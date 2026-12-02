@@ -1,0 +1,67 @@
+html, body {
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#unity-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#unity-container.unity-desktop {
+  width: 100%;
+  height: 100%;
+}
+
+#unity-canvas {
+  background: #000;
+  /* Keep the display large; the WebGL config renders internally at 50%. */
+  width: 100vw;
+  height: 100vh;
+  max-width: 177.78vh; /* 16:9 ratio */
+  max-height: 56.25vw;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  display: block;
+  image-rendering: auto;
+}
+
+#unity-loading-bar {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  z-index: 10;
+}
+
+#unity-logo { width: 154px; height: 130px; background: url('unity-logo-dark.png') no-repeat center }
+#unity-progress-bar-empty { width: 141px; height: 18px; margin-top: 10px; margin-left: 6.5px; background: url('progress-bar-empty-dark.png') no-repeat center }
+#unity-progress-bar-full { width: 0%; height: 18px; margin-top: 10px; background: url('progress-bar-full-dark.png') no-repeat center }
+#unity-footer {
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  z-index: 50;
+  opacity: 0.25;
+  transition: opacity 0.2s ease;
+}
+#unity-footer:hover {
+  opacity: 1;
+}
+#unity-logo-title-footer { display: none; }
+#unity-build-title { display: none; }
+#unity-fullscreen-button { cursor:pointer; width: 38px; height: 38px; background: url('fullscreen-button.png') no-repeat center }
+#unity-warning { position: absolute; left: 50%; top: 5%; transform: translate(-50%); background: white; padding: 10px; display: none; z-index: 100; }

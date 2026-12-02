@@ -1,0 +1,1381 @@
+Play_UI_menu_unpause_01	500274323
+Play_ENV_Trap_Reset	30614829,301306241,969707520
+Play_ENV_Trap_Active	169343747,656347684,943263045
+Play_ENM_Hurt	146697081,574596014
+Play_ENM_Death	680941260
+Play_WPN_Gun_Reload_01	821924980
+Play_WPN_Gun_Shot_01	343635155,931755708,1015706995
+Play_AGUNIM_VO_FIGHT_ATTACK_01	285441179
+Play_AGUNIM_VO_FIGHT_ATTACK_02	351723308
+Play_AGUNIM_VO_FIGHT_ATTACK_03	779775952
+Play_AGUNIM_VO_FIGHT_ATTACK_04	1054358218
+Play_AGUNIM_VO_FIGHT_COOP_01	996088383
+Play_AGUNIM_VO_FIGHT_COOP_02	1064155641
+Play_AGUNIM_VO_FIGHT_HURT_01	947330713
+Play_AGUNIM_VO_FIGHT_HURT_02	1065145748
+Play_AGUNIM_VO_FIGHT_HURT_03	573731928
+Play_AGUNIM_VO_FIGHT_INTRO_01	189667826
+Play_AGUNIM_VO_FIGHT_INTRO_02	376609960
+Play_AGUNIM_VO_FIGHT_INTRO_03	31940560
+Play_AGUNIM_VO_FIGHT_INTRO_04	260153233
+Play_AGUNIM_VO_FIGHT_INTRO_05	1037065000
+Play_AGUNIM_VO_FIGHT_INTRO_06	302546223
+Play_AGUNIM_VO_FIGHT_INTRO_07	987898171
+Play_AGUNIM_VO_FIGHT_INTRO_08	847884549
+Play_AGUNIM_VO_FIGHT_LAUGH_01	221798615
+Play_AGUNIM_VO_FIGHT_LAUGH_02	1001564045
+Play_AGUNIM_VO_FIGHT_LOSE_01	832254408
+Play_AGUNIM_VO_FIGHT_LOSE_02	519221487
+Play_AGUNIM_VO_FIGHT_LOSE_03	171562164
+Play_AGUNIM_VO_FIGHT_LOSE_04	546038605
+Play_AGUNIM_VO_FIGHT_LOSE_05	549488475
+Play_AGUNIM_VO_FIGHT_LOSE_06	17137549
+Play_AGUNIM_VO_FIGHT_LOSE_07	1028226094
+Play_AGUNIM_VO_FIGHT_SHADOW_01	445759411
+Play_AGUNIM_VO_FIGHT_WIN_01	931962921
+Play_AGUNIM_VO_FIGHT_WIN_02	311060912
+Play_AGUNIM_VO_FIGHT_WIN_03	788643853
+Play_AGUNIM_VO_FIGHT_WIN_04	618761410
+Play_AGUNIM_VO_FIGHT_WIN_05	21054848
+Play_AGUNIM_VO_NONCOMBAT_01	538942769
+Play_AGUNIM_VO_NPC_VENDOR_01 {r}	304815093,353476212
+Play_AGUNIM_VO_NPC_VENDOR_02	661882275
+Play_AGUNIM_VO_SHADOW_HURT_01 {r}	174865828,372594581,414006544
+Play_ANM_Gull_Death_01	917449890
+Play_ANM_Gull_Descend_01	310027630
+Play_ANM_Gull_Flap_01	573704714
+Play_ANM_Gull_Flex_01	471428787
+Play_ANM_Gull_Gatling_01	829268080
+Play_ANM_Gull_Intro_01	841930709
+Play_ANM_Gull_Laugh_01	188958435
+Play_ANM_Gull_Leap_01	361485696
+Play_ANM_Gull_Lift_01	61478689
+Play_ANM_Gull_Loop_01	533261830
+Play_ANM_Gull_Outro_01	487680567
+Play_ANM_Gull_Portrait_01	330369477
+Play_ANM_Gull_Rocket_01 {r}	705935,105260471
+Play_ANM_Gull_Shadow_01	1060846157
+Play_ANM_Gull_Shoot_01 {r}	75827240,259022692,776628771
+Play_ANM_Gull_Swing_01	950351164
+Play_BOSS_agunim_charge_01	372100829
+Play_BOSS_agunim_charge_02	1064951283
+Play_BOSS_agunim_charge_03	561650999
+Play_BOSS_agunim_deflect_01	849093575
+Play_BOSS_agunim_intro_01	559126153
+Play_BOSS_agunim_move_01	500905244
+Play_BOSS_agunim_orb_01	157174544
+Play_BOSS_agunim_ribbons_01	237973534
+Play_BOSS_agunim_volley_01	672044817
+Play_BOSS_bashellisk_grow_01	1045143958
+Play_BOSS_bashellisk_move_01	743987530
+Play_BOSS_bashellisk_swallow_01	1060038254
+Play_BOSS_bat_shot_01	547210323
+Play_BOSS_blobulord_burst_01	689593108
+Play_BOSS_blobulord_spew_01	280452186
+Play_BOSS_Blockner_Magic_01	486760363
+Play_BOSS_bulletbros_anger_01	202834156
+Play_BOSS_bulletbros_appear_01	575839144
+Play_BOSS_bulletbros_fistbump_01	477855722
+Play_BOSS_bulletbros_slam_01	423303614
+Play_BOSS_bulletbros_spawn_01	246006956
+Play_BOSS_cannon_dash_01	810772599
+Play_BOSS_cannon_guns_01	654232633
+Play_BOSS_cannon_stop_01	127998798
+Play_BOSS_cyborg_charge_01	622282107
+Play_BOSS_cyborg_clap_01	292667991
+Play_BOSS_cyborg_drop_01	189307575
+Play_BOSS_cyborg_eagle_01	766554820
+Play_BOSS_cyborg_storm_01	848892197
+Play_BOSS_doormimic_appear_01	348371799
+Play_BOSS_doormimic_blast_01	337244143
+Play_BOSS_doormimic_charge_01	652372056
+Play_BOSS_doormimic_death_01	60959116
+Play_BOSS_doormimic_eyes_01	287836758
+Play_BOSS_doormimic_flame_01 {r}	206648601,336857465,1007287906
+Play_BOSS_doormimic_jump_01	490837971
+Play_BOSS_doormimic_land_01	736454758
+Play_BOSS_doormimic_lick_01 {r}	495315232,744893323,833297590
+Play_BOSS_doormimic_turn_01	958974999
+Play_BOSS_doormimic_vanish_01	628302023
+Play_BOSS_doormimic_vomit_01	403434637
+Play_BOSS_doormimic_zap_01 {r}	17713798,574424202,628091140
+Play_BOSS_DragunGold_Baby_Death_01	642602000
+Play_BOSS_DragunGold_Baby_Grabbed_01	387997077
+Play_BOSS_DragunGold_Crackle_01	108083392
+Play_BOSS_DragunGold_Glow_01	383684370
+Play_BOSS_DragunGold_Grenade_01 {r}	595571950,650879715
+Play_BOSS_DragunGold_Growl_01	520474238
+Play_BOSS_DragunGold_Roar_01	945590090
+Play_BOSS_DragunGold_Thunder_01	689680981
+Play_BOSS_dragun_blade_01	215213119
+Play_BOSS_dragun_breath_01	716771540
+Play_BOSS_dragun_charge_01	279939838
+Play_BOSS_dragun_explode_01	435122565
+Play_BOSS_dragun_flap_01 {r}	19497298,251787769,604571299
+Play_BOSS_dragun_glocks_01	551891480
+Play_BOSS_Dragun_Gold_Intro_01	735046233
+Play_BOSS_dragun_heart_burst_01	554855803
+Play_BOSS_dragun_intro_01	246999737
+Play_BOSS_dragun_rocket_01	1052333046
+Play_BOSS_dragun_rpg_01	431458932
+Play_BOSS_dragun_shot_01 {r}	37571997,641443833,936920815
+Play_BOSS_dragun_spin_01 {r}	381374066,649826329,665512464
+Play_BOSS_dragun_stomp_01 {r}	181064189,810566974
+Play_BOSS_dragun_sweep_01	819796635
+Play_BOSS_dragun_throw_01	581059250
+Play_BOSS_dragun_thunder_01	964684258
+Play_BOSS_dragun_transform_01	825408657
+Play_BOSS_dragun_uzi_01	311893000
+Play_BOSS_dragun_weak_01	403553964
+Play_BOSS_energy_shield_01	1072343033
+Play_BOSS_FuseBomb_Attack_Ball_01	15089384
+Play_BOSS_FuseBomb_Attack_Flame_01	226355230
+Play_BOSS_FuseBomb_Attack_Toys_01	874281881
+Play_BOSS_FuseBomb_Intro_01	788862807
+Play_BOSS_general_machinegun_01 {r}	294376858,356604658,430076920
+Play_BOSS_hatch_close_01	109936011
+Play_BOSS_hatch_open_01	1054249189
+Play_BOSS_hatch_squeak_01	420290251
+Play_boss_helicopter_death_01	978541995
+Play_boss_helicopter_flame_01	868022709
+Play_boss_helicopter_loop_01	895880670
+Play_BOSS_lasthuman_bombs_01	854780060
+Play_BOSS_lasthuman_poison_01	307855270
+Play_BOSS_lasthuman_torch_01	438014308
+Play_BOSS_lasthuman_volley_01	1009883607
+Play_BOSS_lichA_crack_01	691176276
+Play_BOSS_lichA_flame_01	201095483
+Play_BOSS_lichA_gatling_01	893275652
+Play_BOSS_lichA_intro_01	969413004
+Play_BOSS_lichA_spinning_01	452585227
+Play_BOSS_lichA_stop_01	322957731
+Play_BOSS_lichA_turn_01	563716136
+Play_BOSS_lichA_twirl_01	844220091
+Play_BOSS_lichB_charge_01 {r}	208845830,458141433,689830186
+Play_BOSS_lichB_explode_01	645980616
+Play_BOSS_lichB_grab_01	220633574
+Play_BOSS_lichB_intro_01	951888290
+Play_BOSS_lichB_spew_01	236081083
+Play_BOSS_lichC_circle_01	525646940
+Play_BOSS_lichC_fall_01	751840224
+Play_BOSS_lichC_gatling_01	755304607
+Play_BOSS_lichC_hook_01 {r}	271177222,346068392,966795323
+Play_BOSS_lichC_intro_01	324461987
+Play_BOSS_lichC_morph_01	427883381
+Play_BOSS_lichC_swing_01 {r}	236940102,347875699,845271509
+Play_BOSS_lichC_zap_01 {r}	321049617,695587297,947123552
+Play_BOSS_mineflayer_belldrop_01	216465915
+Play_BOSS_mineflayer_bellshot_01	694571562
+Play_BOSS_mineflayer_bong_01	1068224750
+Play_BOSS_mineflayer_cute_01	186287012
+Play_BOSS_mineflayer_darken_01	663340328
+Play_BOSS_mineflayer_jingle_01	396348544
+Play_BOSS_mineflayer_ring_01	542120622
+Play_BOSS_mineflayer_trigger_01	843493218
+Play_BOSS_oldking_suck_01	225849695
+Play_BOSS_omegaBeam_charge_01	976306670
+Play_BOSS_omegaBeam_fade_01	147076037
+Play_BOSS_omegaBeam_shot_01 {m}	678367208,683409781,976306670
+Play_BOSS_Punchout_Punch_Block_01	550172513
+Play_BOSS_Punchout_Punch_Hit_01	473239432
+Play_BOSS_Punchout_Punch_KO_01	745800805
+Play_BOSS_Punchout_Swing_Left_01	33425681
+Play_BOSS_Punchout_Swing_Right_01	62102311
+Play_BOSS_queenship_emerge_01	492146816
+Play_BOSS_queenship_explode_01	1016062551
+Play_BOSS_RatMech_Ambience_01	440857666
+Play_BOSS_RatMech_Barrel_01	438418581
+Play_BOSS_RatMech_Bomb_01	964618976
+Play_BOSS_RatMech_Cannon_01	505167450
+Play_BOSS_RatMech_Eye_01	998804474
+Play_BOSS_RatMech_Hop_01	796901994
+Play_BOSS_RatMech_Kneel_01	970749258
+Play_BOSS_RatMech_Lights_01	619599071
+Play_BOSS_RatMech_Missile_01	255102560
+Play_BOSS_RatMech_Roar_01	998726221
+Play_BOSS_RatMech_Shutter_01	253234789
+Play_BOSS_RatMech_Squat_01	837528628
+Play_BOSS_RatMech_Stand_01	557339096
+Play_BOSS_RatMech_Stomp_01	263754134
+Play_BOSS_RatMech_Target_01	983236073
+Play_BOSS_RatMech_Whistle_01	967032482
+Play_BOSS_RatMech_Wizard_Cast_01	576862686
+Play_BOSS_RatMech_Wizard_Death_01	436661869
+Play_BOSS_RatMech_Wizard_Kick_01	783915241
+Play_BOSS_RatMech_Wizard_Out_01	707423981
+Play_BOSS_RatMech_Wizard_Spell_01	635492703
+Play_BOSS_RatPunchout_Arm_01	849534071
+Play_BOSS_RatPunchout_Cheese_01	95590691
+Play_BOSS_RatPunchout_Flash_01	654950567
+Play_BOSS_RatPunchout_Lash_01	925137317
+Play_BOSS_RatPunchout_Munch_01	898700541
+Play_BOSS_RatPunchout_Player_Charge_01	400759791
+Play_BOSS_RatPunchout_Player_Dodge_01	253966419
+Play_BOSS_RatPunchout_Prep_01	518904689
+Play_BOSS_Rat_Cheese_Burst_01	390086835
+Play_BOSS_Rat_Cheese_Burst_02	405659571
+Play_BOSS_Rat_Cheese_Jump_01	1011179095
+Play_BOSS_Rat_Cheese_Summon_01	742720647
+Play_BOSS_Rat_Intro_Chuckle_01	397961168
+Play_BOSS_Rat_Kunai_Prep_01	825418255
+Play_BOSS_Rat_Tail_Spin_01	153379377
+Play_BOSS_Rat_Tail_Whip_01	246942497
+Play_BOSS_Rat_Trap_Prep_01	125794570
+Play_BOSS_Rat_Trap_Snap_01	603049134
+Play_BOSS_rival_shield_01	564486423
+Play_BOSS_spacebaby_arrive_01	641169710
+Play_BOSS_spacebaby_brainwave_01	985195985
+Play_BOSS_spacebaby_charge_01	49164694
+Play_BOSS_spacebaby_explode_01	1010101181
+Play_BOSS_spacebaby_intro_01	551830222
+Play_BOSS_spacebaby_vomit_01	1048288586
+Play_BOSS_space_zap_01	331170046
+Play_BOSS_tank_bullet_01	411246026
+Play_BOSS_tank_death_01	724350617
+Play_BOSS_tank_grenade_01	604142258
+Play_BOSS_tank_idle_01	970085444
+Play_BOSS_tank_move_01	241801920
+Play_BOSS_tank_shot_01 {r}	334796777,912662266,982487687
+Play_BOSS_wall_slam_01 {r}	914299917,921739974,1018083213
+Play_CHR_agunim_voice_01	450781852
+Play_CHR_alien_voice_01	527872454
+Play_CHR_barefoot_stairs_01	118381548
+Play_CHR_boot_stairs_01	263225487
+Play_CHR_bower_voice_01	594830284
+Play_CHR_brat_voice_01	288986085
+Play_CHR_bullet_stairs_01	543446802
+Play_CHR_computer_voice_01	351450313
+Play_CHR_convict_voice_01	416549648
+Play_CHR_dice_voice_01	829132442
+Play_CHR_dodge_leap_01 {r}	336364124,878314605,952830574
+Play_CHR_fall_land_01 {r}	265944561,721653017,851858114
+Play_CHR_fall_respawn_01	416118625
+Play_CHR_final_splash_01	183922714
+Play_CHR_forever_fall_01	21059927
+Play_CHR_frump_voice_01	897637978
+Play_CHR_general_death_01	142510994
+Play_CHR_general_hurt_01	349121684
+Play_CHR_general_hurt_02	349121684
+Play_CHR_ghost_appear_01	33138535
+Play_CHR_golem_voice_01	1009659689
+Play_CHR_Goofy_Voice_01	881154967
+Play_CHR_gunslingking_voice_01 {r}	416549648,425983408
+Play_CHR_jolly_voice_01	922765033
+Play_CHR_Lady_Voice_01	923615826
+Play_CHR_major_damage_01	142510994
+Play_CHR_male_voice_01	425983408
+Play_CHR_manly_voice_01	470983905
+Play_CHR_muncher_chew_01	497258549
+Play_CHR_muncher_eat_01	628434618
+Play_CHR_ninja_dash_01 {r}	63173118,549031817,690431231
+Play_CHR_oldman_voice_01	174587812
+Play_CHR_Owl_Voice_01	520615031
+Play_CHR_rat_voice_01	651434057
+Play_CHR_robot_stairs_01	905097542
+Play_CHR_robot_voice_01	952349483
+Play_CHR_shadow_curse_01	655746908
+Play_CHR_shopkeep_voice_01	124520747
+Play_CHR_spacerogue_voice_01	153413894
+Play_CHR_teen_voice_01	442315488
+Play_CHR_truthknower_vanish_01	348360815
+Play_CHR_weapon_charged_01	985152601
+Play_ENM_amulet_conjure_01	857945042
+Play_ENM_beholster_charging_01	1006757692
+Play_ENM_beholster_death_01	2848215
+Play_ENM_beholster_intro_01	970897573
+Play_ENM_beholster_melt_01	556484917
+Play_ENM_beholster_teleport_01	603485253
+Play_ENM_beholster_teleport_02	277153743
+Play_ENM_bigshroom_cloud_01	565461820
+Play_ENM_bigshroom_jump_01	848448164
+Play_ENM_bigshroom_roar_01	1000018439
+Play_ENM_bird_egg_01	605520751
+Play_ENM_blobulord_bubble_01 {r}	739001785,762625147,873639540
+Play_ENM_blobulord_charge_01	897158606
+Play_ENM_blobulord_death_01	714496373
+Play_ENM_blobulord_intro_01	1049153554
+Play_ENM_blobulord_leap_01	1374281
+Play_ENM_blobulord_reform_01	731085635
+Play_ENM_blobulord_splash_01	217260458
+Play_ENM_blobulord_stream_01	553412629
+Play_ENM_bombshee_scream_01	2354706
+Play_ENM_book_blast_01	651029176
+Play_ENM_book_charge_01	627735963
+Play_ENM_bullat_charge_01	455606347
+Play_ENM_bullat_tackle_01	596333441
+Play_ENM_bulletking_charge_01	752590670
+Play_ENM_bulletking_explode_01	400352501
+Play_ENM_bulletking_shot_01 {r}	186286468,195424117,567209475,1005030915
+Play_ENM_bulletking_skull_01	858853748
+Play_ENM_bulletking_slam_01 {r}	11907198,298948865,442249891,1042100353
+Play_ENM_bulletking_spin_01	380860716
+Play_ENM_bulletking_throw_01	741124144
+Play_ENM_bulletking_wine_01	84553141
+Play_ENM_bullet_dash_01	78029679
+Play_ENM_bullet_fistbump_01	109318232
+Play_ENM_cannonarmor_blast_01	139388372
+Play_ENM_cannonarmor_charge_01	109496756
+Play_ENM_cannonball_blast_01 {r}	153033391,285213234,772558135,1061297494
+Play_ENM_cannonball_burst_01	565158248
+Play_ENM_cannonball_explode_01	115353350
+Play_ENM_cannonball_eyes_01	154249491
+Play_ENM_cannonball_intro_01	734555882
+Play_ENM_cannonball_launch_01	92113204
+Play_ENM_cannonball_roll_01	612324258
+Play_ENM_cannonball_spray_01	567947648
+Play_ENM_cannonball_whips_01	259077457
+Play_ENM_chainknight_prep_01	67273168
+Play_ENM_chainknight_swing_01	366493896
+Play_ENM_chain_shot_01	578216972
+Play_ENM_chanceBullet_Box_01	326627513
+Play_ENM_chanceBullet_Burst_01	762791871
+Play_ENM_Chancebulon_Cry_01	255072376
+Play_ENM_creecher_burst_01	146665021
+Play_ENM_creecher_charge_01	410374969
+Play_ENM_creecher_peel_01	65483579
+Play_ENM_critter_poof_01	438073597
+Play_ENM_cube_dash_01	348990732
+Play_ENM_cult_charge_01	223763631
+Play_ENM_cult_spew_01 {r}	409921293,567102074
+Play_ENM_darken_world_01	557741018
+Play_ENM_Death [CHR_Enemy=Bashellisk]	924538245
+Play_ENM_Death [CHR_Enemy=Bird] {r}	308710085,528981179
+Play_ENM_Death [CHR_Enemy=Blobulin]	680941260
+Play_ENM_Death [CHR_Enemy=Blobulon] {r}	435439457,590853302
+Play_ENM_Death [CHR_Enemy=Bombshee]	506731503
+Play_ENM_Death [CHR_Enemy=Bone_Bullet_Man] {r}	416992194,982983547
+Play_ENM_Death [CHR_Enemy=Bubble_Lizard]	561794589
+Play_ENM_Death [CHR_Enemy=Bullet_Bat] {r}	710128017,908585631
+Play_ENM_Death [CHR_Enemy=Bullet_Bro_Shades] {r}	38879185,831654745
+Play_ENM_Death [CHR_Enemy=CannonBallrog]	392282289
+Play_ENM_Death [CHR_Enemy=Cannon]	373846480
+Play_ENM_Death [CHR_Enemy=ChanceBullet]	332422054
+Play_ENM_Death [CHR_Enemy=Chicken] {r}	23905509,241755320,260490644,475933516
+Play_ENM_Death [CHR_Enemy=Creecher] {r}	49322545,214982198
+Play_ENM_Death [CHR_Enemy=DemonWall]	1036628088
+Play_ENM_Death [CHR_Enemy=Devil_Bullet] {r}	161641347,735313501
+Play_ENM_Death [CHR_Enemy=Dragun]	306342917
+Play_ENM_Death [CHR_Enemy=Fairy]	396351191
+Play_ENM_Death [CHR_Enemy=FuseBomb]	592101377
+Play_ENM_Death [CHR_Enemy=Gargoyle]	253521667
+Play_ENM_Death [CHR_Enemy=Ghost] {r}	117900130,698508506
+Play_ENM_Death [CHR_Enemy=Gorgun]	327502925
+Play_ENM_Death [CHR_Enemy=GripMaster]	179592280
+Play_ENM_Death [CHR_Enemy=Jammer] {r}	65896912,562305014
+Play_ENM_Death [CHR_Enemy=Keyman]	534337176
+Play_ENM_Death [CHR_Enemy=LichA]	730679859
+Play_ENM_Death [CHR_Enemy=Mech]	105310655
+Play_ENM_Death [CHR_Enemy=Metal_Bullet_Man] {r}	346437373,769304459
+Play_ENM_Death [CHR_Enemy=Meta]	182619271
+Play_ENM_Death [CHR_Enemy=Mimic]	575139172
+Play_ENM_Death [CHR_Enemy=Mine_Flayer]	392282289,396348544
+Play_ENM_Death [CHR_Enemy=Mummy_Bullet_Man] {r}	21551852,793686895
+Play_ENM_Death [CHR_Enemy=Mushroom_Large]	584392646
+Play_ENM_Death [CHR_Enemy=Mushroom_Small] {r}	476330504,529377092
+Play_ENM_Death [CHR_Enemy=Mutant] {r}	574854855,1009863988
+Play_ENM_Death [CHR_Enemy=PhaseSpider]	483448143
+Play_ENM_Death [CHR_Enemy=Plastic_Bullet_Man] {r}	49322545,214982198
+Play_ENM_Death [CHR_Enemy=QueenShip]	8063370
+Play_ENM_Death [CHR_Enemy=RatMech]	645980616,998726221
+Play_ENM_Death [CHR_Enemy=Revolvenant]	398870702
+Play_ENM_Death [CHR_Enemy=Rubber_Bullet_Man] {r}	158461512,962818782
+Play_ENM_Death [CHR_Enemy=Snake] {r}	11763669,185843477,938641522
+Play_ENM_Death [CHR_Enemy=SpaceBaby]	510989228
+Play_ENM_Death [CHR_Enemy=Squidface] {r}	735029683,740189368
+Play_ENM_Death [CHR_Enemy=Tarnisher]	428915659
+Play_ENM_Death [CHR_Enemy=WizardRed] {r}	81285465,1043893927
+Play_ENM_deathray_charge_01	1004282935
+Play_ENM_deathray_shot_01 {m}	678367208,683409781
+Play_ENM_demonwall_barf_01	631133410
+Play_ENM_demonwall_intro_01	268947106
+Play_ENM_electric_charge_01	545774572
+Play_ENM_flame_veil_01	977061930
+Play_ENM_gorgun_breech_01	171098247
+Play_ENM_gorgun_dive_01	473812538
+Play_ENM_gorgun_gaze_01	514252039
+Play_ENM_gorgun_scream_01	29432369
+Play_ENM_gorgun_shot_01	1048187266
+Play_ENM_gorgun_spin_01	949144404
+Play_ENM_Grip_Master_Eject_01	693752214
+Play_ENM_Grip_Master_Lockon_01	128954916,554390778
+Play_ENM_Grip_Master_Swipe_01	611216012
+Play_ENM_Grip_Master_Swipe_02	820262593
+Play_ENM_gunknight_shockwave_01	95067259
+Play_ENM_gunnut_shockwave_01 {r}	270941292,460792980
+Play_ENM_gunnut_swing_01	490504139
+Play_ENM_hammer_smash_01	70700938
+Play_ENM_hammer_target_01	388403882
+Play_ENM_highpriest_blast_01	536828484
+Play_ENM_highpriest_cloak_01	342641337
+Play_ENM_highpriest_death_01	827146696
+Play_ENM_highpriest_decloak_01	1035204167
+Play_ENM_highpriest_gatling_01	965160663
+Play_ENM_highpriest_intro_01	1027289072
+Play_ENM_highpriest_whips_01	86252366
+Play_ENM_holy_cross_01	124587171
+Play_ENM_Hurt [CHR_Enemy=Bashellisk] {r}	162003650,621054700
+Play_ENM_Hurt [CHR_Enemy=Beholster] {r}	260128382,418333122,766086593
+Play_ENM_Hurt [CHR_Enemy=Bullet_Bro_Shades] {r}	361614437,664585754
+Play_ENM_Hurt [CHR_Enemy=CannonBallrog] {r}	447417964,712290228,900303941
+Play_ENM_Hurt [CHR_Enemy=Cannon] {r}	276696302,430158905,934735391
+Play_ENM_Hurt [CHR_Enemy=ChanceBullet] {r}	146697081,574596014
+Play_ENM_Hurt [CHR_Enemy=Creecher] {r}	435197720,1024419608
+Play_ENM_Hurt [CHR_Enemy=DemonWall] {r}	504793022,837248090
+Play_ENM_Hurt [CHR_Enemy=Dragun] {r}	118248672,251284690,524285262,590328670,1012690330
+Play_ENM_Hurt [CHR_Enemy=Gorgun] {r}	58302650,283014234,439459018,588919883
+Play_ENM_Hurt [CHR_Enemy=LastHuman] {r}	32221287,247706977,851879714
+Play_ENM_Hurt [CHR_Enemy=LichA] {r}	789172584,818883451,1054531153
+Play_ENM_Hurt [CHR_Enemy=Metal_Bullet_Man] {r}	362491208,823670717
+Play_ENM_Hurt [CHR_Enemy=Mummy_Bullet_Man] {r}	640228836,641652587
+Play_ENM_Hurt [CHR_Enemy=Mutant] {r}	680555071,819911569
+Play_ENM_Hurt [CHR_Enemy=Plastic_Bullet_Man] {r}	431035611,794640624
+Play_ENM_Hurt [CHR_Enemy=Rubber_Bullet_Man] {r}	211668505,591720918
+Play_ENM_Hurt [CHR_Enemy=SpaceBaby] {r}	67562423,173222387,276539461,410628120
+Play_ENM_Hurt [CHR_Enemy=WizardRed] {r}	644979123,853960512
+Play_ENM_icecube_death_01	786579977
+Play_ENM_iceslime_blast_01	579244144
+Play_ENM_iceslime_charge_01	522673900
+Play_ENM_iceslime_shot_01 {r}	64095652,660389094,769862097
+Play_ENM_ironmaiden_blast_01 {r}	6113994,35681738,365673326,373795942,430941752,724840059
+Play_ENM_ironmaiden_close_01	785325741
+Play_ENM_ironmaiden_open_01	703147992
+Play_ENM_ironmaiden_shatter_01	248364899
+Play_ENM_ironmaiden_stomp_01	705907869
+Play_ENM_jammer_curse_01	913843011
+Play_ENM_kali_blast_01 {r}	192875976,261615421,943606595,1071916180
+Play_ENM_kali_burst_01	611583994
+Play_ENM_kali_charge_01	287784735
+Play_ENM_kali_explode_01	369114417
+Play_ENM_kali_pop_01	186448388
+Play_ENM_kali_shockwave_01	201547263
+Play_ENM_Kali_Transform_01	73850605
+Play_ENM_lighten_world_01	198517850
+Play_ENM_lizard_bubble_01 {r}	160967139,233815478,739012007
+Play_ENM_magic_circle_01	885321713
+Play_enm_mech_step_01	352139153
+Play_ENM_mummy_curse_01	681454816
+Play_ENM_mushroom_charge_01	238023542
+Play_ENM_mushroom_cloud_01	310969695
+Play_ENM_orb_laser_01	983796868
+Play_ENM_PhaseSpider_Appear_01	31255454
+Play_ENM_PhaseSpider_Spray_01	835544862
+Play_ENM_PhaseSpider_Vanish_01	266033810
+Play_ENM_PhaseSpider_Weave_01	1011257748
+Play_ENM_plasma_burst_01	751924463
+Play_ENM_pop_shot_01 {r}	132567737,150399783
+Play_ENM_reaper_spawn_01	1027289072
+Play_ENM_revolvenant_chain_01	957869358
+Play_ENM_revolvenant_circle_01	938987425
+Play_ENM_rock_blast_01 {r}	76786065,477019693
+Play_ENM_rubber_blast_01 {r}	192875976,742981650,943606595,1071916180
+Play_ENM_rubber_bounce_01	299920100
+Play_ENM_rubber_charging_01	1047716385
+Play_ENM_rubber_shock_01	624556729
+Play_ENM_screamer_scream_01	137221597
+Play_ENM_shelleton_beam_01	228845852
+Play_ENM_shelleton_impact_01 {r}	118051643,438263554
+Play_ENM_shelleton_melt_01	488658668
+Play_ENM_shells_gather_01 {r}	32434347,260215764,382003665
+Play_ENM_shotgun_burst_01 {r}	130719539,282017948,336228953
+Play_ENM_smiley_whistle_01	806839643
+Play_ENM_snake_shot_01 {r}	158884008,619713359,788079771
+Play_ENM_spawn_appear_01	575839144
+Play_ENM_squidface_cast_01	633342797
+Play_ENM_squidface_chant_01	39027525
+Play_ENM_squidface_illusion_01	559401270
+Play_ENM_statue_charge_01	25358702
+Play_ENM_statue_glow_01	36200213
+Play_ENM_statue_intro_01	200688510,271479069
+Play_ENM_statue_jump_01 {r}	119290391,234092919,755748323
+Play_ENM_statue_ring_01	600464260
+Play_ENM_Tarnisher_Awake_01	374326493
+Play_ENM_Tarnisher_Bite_01	268181955
+Play_ENM_Tarnisher_Chew_01	825092820
+Play_ENM_Tarnisher_Seeking_01	593609789
+Play_ENM_Tarnisher_Spit_01	529431023
+Play_ENM_Tarnisher_Tarnish_01	142406476
+Play_ENM_tutorialknight_appear_01	262111116
+Play_ENM_tutorialknight_vanish_01	230867107
+Play_ENM_Wake [CHR_Enemy=Keyman]	540177640
+Play_ENM_WallMimic_Walk_01	107598926
+Play_ENM_wizardred_appear_01	898625871
+Play_ENM_wizardred_chant_01 {r}	196872360,712746573,1035986928
+Play_ENM_wizardred_conjure_01	712746573
+Play_ENM_wizardred_orb_01	206728775
+Play_ENM_wizardred_shoot_01 {r}	350035770,1000593640
+Play_ENM_wizardred_swing_01	559512173
+Play_ENM_wizard_book_01	913635441
+Play_ENM_wizard_page_01	53941457
+Play_ENM_wizard_summon_01	170843310
+Play_ENM_zombie_rise_01 {r}	66720928,503600662
+Play_ENV_acidsizzle_loop_01	1051575562
+Play_ENV_final_flash_01	213726943
+Play_ENV_final_shot_01	325141601
+Play_ENV_oilfire_ignite_01 {m}	343287110,623917443
+Play_ENV_puddle_zap_01 {r}	220613679,510337126,591210473
+Play_ENV_quake_loop_01	667469706
+Play_ENV_rain_loop_01	395432654
+Play_ENV_thunder_flash_01	643980466
+Play_ENV_time_shatter_01	244428831
+Play_ENV_Trap_Active [ENV_Trap=Buzzsaw]	900507294
+Play_ENV_Trap_Active [ENV_Trap=Flame] {r}	172379280,207716659,435822759
+Play_ENV_Trap_Active [ENV_Trap=Log]	780710574
+Play_ENV_Trap_Active [ENV_Trap=Pit] {r}	338445485,694294078,915294169
+Play_ENV_Trap_Active [ENV_Trap=Spikes] {r}	169343747,656347684,943263045
+Play_ENV_Trap_Reset [ENV_Trap=Pit]	581670067
+Play_ENV_Trap_Reset [ENV_Trap=Spikes] {r}	30614829,301306241,969707520
+Play_ENV_water_splash_01	729247832
+Play_Fall	378553753
+Play_Fall_Convict	378553753
+Play_FS_CHR_Player_Bullet_FS_Surfaces_Stone_{r}	128737154,231262612,956645980
+Play_FS_CHR_Player_Bullet_FS_Surfaces_Water_{r}	128737154,231262612,429826295,868027328,956645980,986909488
+Play_FS_CHR_Player_Convict_FS_Surfaces_Carpet_{r}	566822691,743044348,1031089104
+Play_FS	47347013,899259902,1012905310
+Play_FS_CHR_Player_Convict_FS_Surfaces_Stone_{r}	47347013,899259902,1012905310
+Play_FS_CHR_Player_Convict_FS_Surfaces_Water_{r}	327650755,342987174,813762424
+Play_FS_CHR_Player_Cosmonaut_FS_Surfaces_Carpet_{r}	48456862,365838333,687012722
+Play_FS_CHR_Player_Cosmonaut_FS_Surfaces_Stone_{r}	402342324,885604745,894731227
+Play_FS_CHR_Player_Cosmonaut_FS_Surfaces_Water_{r}	389692789,416353297,507332384
+Play_FS_CHR_Player_Ninja_FS_Surfaces_Carpet_{r}	5003164,501139599
+Play_FS_CHR_Player_Ninja_FS_Surfaces_Stone_{r}	894404529,931299623
+Play_FS_CHR_Player_Ninja_FS_Surfaces_Water_{r}	429826295,868027328,986909488
+Play_FS_CHR_Player_Robot_FS_Surfaces_Carpet_{r}	235300745,349292209,831341438
+Play_FS_CHR_Player_Robot_FS_Surfaces_Stone_{r}	152364922,199367820,490861200
+Play_FS_CHR_Player_Robot_FS_Surfaces_Water_{r}	887938797,941745510,1030828992
+Play_FS_ENM [CHR_Enemy=BigBulletBoy] {r}	63716047,528498384
+Play_FS_ENM [CHR_Enemy=BigBulletGirl] {r}	289859536,473527624,1056491513
+Play_FS_ENM [CHR_Enemy=Bone_Bullet_Man] {r}	625366070,849625632,966159287
+Play_FS_ENM [CHR_Enemy=BulletGal] {r}	429458105,736468920,767929672
+Play_FS_ENM [CHR_Enemy=Mimic] {r}	444955832,631350672,722331652
+Play_FS_ENM [CHR_Enemy=Mummy_Bullet_Man] {r}	105721826,894404529,931299623
+Play_FS_ENM [CHR_Enemy=Plastic_Bullet_Man] {r}	259496233,707540100,980418502
+Play_FS_ENM [CHR_Enemy=Rubber_Bullet_Man] {r}	94061373,214582631,703798987
+Play_FS_ENM [CHR_Enemy=Shelleton] {r}	9569538,966534853,1013221617
+Play_FS_rat_leap_01 {r}	205749975,464583902,627743654
+Play_FS_Shotgun_01 [FS_Surfaces=Water] {r}	259496233,429826295,707540100,868027328,980418502,986909488
+Play_FS_Shotgun_Leap_01 {r}	634189610,773717935,1066343989
+Play_FS_Shotgun_Roll_01 {r}	155559175,562616322
+Play_ITM_CheeseWheel_Finish_01	316909286
+Play_ITM_CheeseWheel_Munch_01	35125107
+Play_ITM_Crisis_Stone_Impact_01 {r}	305236997,740864212,928358156
+Play_ITM_Crisis_Stone_Reload_01 {r}	535546805,721026056,783368908
+Play_ITM_Crisis_Stone_Shield_01	928575213
+Play_ITM_Folding_Table_Use_01	341958649
+Play_ITM_Macho_Brace_Active_01	883104421
+Play_ITM_Macho_Brace_Fade_01	909746639
+Play_ITM_Macho_Brace_Trigger_01	339077744
+Play_ITM_Table_Time_Freeze_01	687888161
+Play_Leap	336364124,878314605,952830574
+Play_Leap_Robot	435908709,455835623,687877645
+Play_MUS_Anthem	911615517
+Play_MUS_Boss_Theme_Beholster	215257685,714901174
+Play_MUS_Boss_Theme_Dragun_01	447491560
+Play_MUS_Boss_Theme_Dragun_02	796298511
+Play_MUS_Boss_Theme_Gull	215257685,760688802
+Play_MUS_Boss_Theme_Lich	288902312
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=Drone)	716546820
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=Intro)	679442419,716546820
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=Loop_A)	130798924
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=Loop_B)	309847617
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=NPC) (MUS_NPC_Theme=Curse_Fountain)	28982976
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=NPC) (MUS_NPC_Theme=Curse_Shop)	652576308
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=NPC) (MUS_NPC_Theme=Gunsling_King) (MUS_Gunsling_King=Lose)	594047658
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=NPC) (MUS_NPC_Theme=Gunsling_King) (MUS_Gunsling_King=Normal)	557539702
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=NPC) (MUS_NPC_Theme=Gunsling_King) (MUS_Gunsling_King=Win)	350476711
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=NPC) (MUS_NPC_Theme=Map_Link)	466345304
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=NPC) (MUS_NPC_Theme=Mash_Nurses)	541539148
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=NPC) (MUS_NPC_Theme=Shrines_General)	942233382
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=NPC) (MUS_NPC_Theme=Synergy_Witch)	442307456
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=NPC) (MUS_NPC_Theme=Vampire_Lady)	363811150
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=Secret_Room)	25553415
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=Shop)	277200923
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Drone)	752248867
+Play_MUS_BulletHell_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Loop_A)	384339435,460455914
+Play_MUS_Castle_Theme_01 (MUS_Dungeon_Theme=Drone)	1057124121
+Play_MUS_Castle_Theme_01 (MUS_Dungeon_Theme=Intro)	106971835,1057124121
+Play_MUS_Castle_Theme_01 (MUS_Dungeon_Theme=Loop_A)	112811749
+Play_MUS_Castle_Theme_01 (MUS_Dungeon_Theme=Loop_B)	977010434
+Play_MUS_Castle_Theme_01 (MUS_Dungeon_Theme=Loop_C)	946487499
+Play_MUS_Castle_Theme_01 (MUS_Dungeon_Theme=Loop_D)	197771922
+Play_MUS_Castle_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Drone)	752248867
+Play_MUS_Catacombs_Theme_01 (MUS_Dungeon_Theme=Drone)	322476413
+Play_MUS_Catacombs_Theme_01 (MUS_Dungeon_Theme=Intro)	322476413,566333719
+Play_MUS_Catacombs_Theme_01 (MUS_Dungeon_Theme=Loop_A)	264431923
+Play_MUS_Catacombs_Theme_01 (MUS_Dungeon_Theme=Loop_B)	429744503
+Play_MUS_Catacombs_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Drone)	752248867
+Play_MUS_Cathedral_Theme_01 (MUS_Dungeon_Theme=Drone)	874462913
+Play_MUS_Cathedral_Theme_01 (MUS_Dungeon_Theme=Intro)	588810488,874462913
+Play_MUS_Cathedral_Theme_01 (MUS_Dungeon_Theme=Loop_A)	955996696
+Play_MUS_Cathedral_Theme_01 (MUS_Dungeon_Theme=Loop_B)	152596069
+Play_MUS_Cathedral_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Drone)	752248867
+Play_MUS_Dungeon_Rat_Theme_01 (MUS_Dungeon_Theme=Drone)	772217246
+Play_MUS_Dungeon_Rat_Theme_01 (MUS_Dungeon_Theme=Intro)	772217246
+Play_MUS_Dungeon_Rat_Theme_01 (MUS_Dungeon_Theme=Loop_A)	23166287
+Play_MUS_Dungeon_Rat_Theme_01 (MUS_Dungeon_Theme=Loop_B)	382889660
+Play_MUS_Dungeon_Rat_Theme_01 (MUS_Dungeon_Theme=Loop_D)	382889660
+Play_MUS_Dungeon_Theme_01 (MUS_Dungeon_Theme=Drone)	527418497
+Play_MUS_Dungeon_Theme_01 (MUS_Dungeon_Theme=Intro)	489490153,527418497
+Play_MUS_Dungeon_Theme_01 (MUS_Dungeon_Theme=Loop_A)	161869773
+Play_MUS_Dungeon_Theme_01 (MUS_Dungeon_Theme=Loop_B)	485604823
+Play_MUS_Dungeon_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Drone)	752248867
+Play_MUS_Ending_Bullet_01	572118340
+Play_MUS_Ending_Convict_01 (MUS_Ending_Phases=Phase_2)	1035909114
+Play_MUS_Ending_Convict_01	476115621
+Play_MUS_Ending_Guide_01	939246193
+Play_MUS_Ending_Marine_01	1001481218
+Play_MUS_Ending_Pilot_01	229309685
+Play_MUS_Ending_Robot_01	390504282
+Play_MUS_Forge_Theme_01 (MUS_Dungeon_Theme=Drone)	783548045
+Play_MUS_Forge_Theme_01 (MUS_Dungeon_Theme=Intro)	450215302,783548045
+Play_MUS_Forge_Theme_01 (MUS_Dungeon_Theme=Loop_A)	439287876
+Play_MUS_Forge_Theme_01 (MUS_Dungeon_Theme=Loop_B)	446514096
+Play_MUS_Forge_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Drone)	752248867
+Play_MUS_Foyer_Theme_01 (MUS_Dungeon_Theme=Elevator)	340427275
+Play_MUS_Foyer_Theme_01 (MUS_Dungeon_Theme=Intro)	455832937
+Play_MUS_Foyer_Theme_01 (MUS_Dungeon_Theme=Shop)	881012226
+Play_MUS_Foyer_Theme_01 (MUS_Dungeon_Theme=Sorceress)	366067516
+Play_MUS_Foyer_Theme_01 (MUS_Dungeon_Theme=Win_State)	994163000
+Play_MUS_Foyer_Theme_01	1022225115
+Play_MUS_Intro_Beat_01	762150046
+Play_MUS_Intro_Beat_02	982444809
+Play_MUS_Intro_Drum_01	564785281
+Play_MUS_Intro_Drum_02	632704564
+Play_MUS_Lich_Double_01	264605306
+Play_MUS_Lich_Phase_02	230455781
+Play_MUS_Lich_Phase_03	53676520
+Play_MUS_Lich_Stinger_01	20615131
+Play_MUS_Lich_Transition_01	793937233
+Play_MUS_Lich_Transition_02	955797025
+Play_MUS_Lich_Transition_03 {m}	158972141,345858003
+Play_MUS_Map_Intro_01	570060726
+Play_MUS_Mines_Theme_01 (MUS_Dungeon_Theme=Drone)	178062546
+Play_MUS_Mines_Theme_01 (MUS_Dungeon_Theme=Intro)	178062546,488094331
+Play_MUS_Mines_Theme_01 (MUS_Dungeon_Theme=Loop_A)	536647156
+Play_MUS_Mines_Theme_01 (MUS_Dungeon_Theme=Loop_B)	63981744
+Play_MUS_Mines_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Drone)	752248867
+Play_MUS_Office_Theme_01 (MUS_Dungeon_Theme=Drone)	1066165456
+Play_MUS_Office_Theme_01 (MUS_Dungeon_Theme=Intro)	311667205,1066165456
+Play_MUS_Office_Theme_01 (MUS_Dungeon_Theme=Loop_A)	237422445
+Play_MUS_Office_Theme_01 (MUS_Dungeon_Theme=Loop_B)	454116179
+Play_MUS_Office_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Drone)	752248867
+Play_MUS_RatPunch_Intro_01	549122855
+Play_MUS_RatPunch_Theme_01	35320487
+Play_MUS_RatPunch_Theme_02	943498174
+Play_MUS_RatPunch_Theme_03	948955191
+Play_MUS_RatPunch_Transition_01	693125061
+Play_MUS_RatPunch_Transition_02	439834346
+Play_MUS_Rat_Theme_01	616789478
+Play_MUS_Rat_Theme_02	27396806
+Play_MUS_Sewer_Theme_01 (MUS_Dungeon_Theme=Drone)	870529634
+Play_MUS_Sewer_Theme_01 (MUS_Dungeon_Theme=Intro)	870529634,1010793650
+Play_MUS_Sewer_Theme_01 (MUS_Dungeon_Theme=Loop_A)	68620421
+Play_MUS_Sewer_Theme_01 (MUS_Dungeon_Theme=Loop_B)	375180633
+Play_MUS_Sewer_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Drone)	752248867
+Play_MUS_Space_Intro_01	549543951
+Play_MUS_Space_Theme_01 (MUS_Dungeon_Theme=Drone)	86901557
+Play_MUS_Space_Theme_01 (MUS_Dungeon_Theme=Intro)	86901557,940012354
+Play_MUS_Space_Theme_01 (MUS_Dungeon_Theme=Loop_A)	852555435
+Play_MUS_Space_Theme_01 (MUS_Dungeon_Theme=Loop_B)	280401393
+Play_MUS_Space_Theme_01 (MUS_Dungeon_Theme=Winchester) (MUS_Winchester_Theme=Drone)	752248867
+Play_MUS_Title_Theme_01 (Win_State=Win)	280175219
+Play_MUS_Title_Theme_01	606292768
+Play_npc_Blessing_GunAlt_01	319919971
+Play_npc_Blessing_Rainbow_Get_01	632595890
+Play_npc_Blessing_Rainbow_Remove_01	341529691
+Play_NPC_Blessing_Slow_Tonic_01	780472958
+Play_NPC_Blessing_Speed_Tonic_01	398070316
+Play_NPC_Blessing_Synergy_Get_01	32235763
+Play_NPC_faerie_heal_01	409813865
+Play_NPC_gunball_dispense_01	329007718
+Play_NPC_magic_blessing_01	355765056
+Play_OBJ_ammo_pickup_01	504941319
+Play_OBJ_ammo_suck_01	305091405,1036901426
+Play_OBJ_anvil_strike_01	887215653
+Play_OBJ_armor_collapse_01 {r}	337472217,553098897,755438230
+Play_OBJ_ash_burst_01 {r}	82643966,613164397
+Play_OBJ_barrel_break_01 {r}	171754167,938759983,1035516873
+Play_OBJ_blackchest_spawn_01	549349218
+Play_OBJ_blackhole_close_01	698369173
+Play_OBJ_blackhole_vortex_01 {r} {m}	345360284,386450479,1063960559
+Play_OBJ_bloodybullet_proc_01	215645095
+Play_OBJ_bomb_fuse_01	925332259,976261244
+Play_OBJ_book_drop_01 {r}	747053912,914815960,926437391
+Play_OBJ_bossdoor_open_01	433850242
+Play_OBJ_bottle_cork_01	912643851
+Play_OBJ_boulder_break_01 {r}	114676994,701543508,950025933
+Play_OBJ_boulder_crash_01	459458208
+Play_obj_bowler_burn_01	623917443
+Play_obj_bowler_flame_01	343287110
+Play_obj_bowler_ignite_01	272940713
+Play_obj_box_break_01 {r}	596101550,935412715
+Play_OBJ_box_cover_01	312269813
+Play_OBJ_box_uncover_01	230301679
+Play_OBJ_brazier_flip_01	951782137
+Play_OBJ_bullet_stomp_01 {r}	121719457,142510994,227951183
+Play_OBJ_bush_whack_01 {r}	214522146,410027358,1043792363
+Play_OBJ_candle_fall_01 {r}	117307289,417497849,917154917
+Play_OBJ_candle_splat_01 {r}	69458012,817844021
+Play_OBJ_cardoor_close_01	751228725
+Play_OBJ_cardoor_open_01	398657170
+Play_OBJ_car_drive_01	308588027
+Play_OBJ_cauldron_splash_01	696513073
+Play_OBJ_cauldron_use_01	500854739
+Play_obj_cell_explode_01	385633933
+Play_OBJ_chaff_blast_01	658472711
+Play_OBJ_chainpot_drop_01	985933430
+Play_OBJ_chain_switch_01	1036733124
+Play_obj_chair_break_01 {r}	584237923,835384112
+Play_OBJ_chalice_clank_01	496593986
+Play_OBJ_chandelier_impact_01 {r}	360630495,399852300,556365599,748623918,815247285
+Play_OBJ_charmhorn_use_01	117991235
+Play_OBJ_chestglitch_loop_01 {m}	25907715,189206902,348294802,427746799
+Play_OBJ_chestwarp_use_01	178314312
+Play_OBJ_chest_open_01	274493964
+Play_OBJ_chest_shake_01	1013065736
+Play_OBJ_chest_surprise_01	550732286
+Play_OBJ_Chest_Synergy_Lose_01	745857922
+Play_OBJ_Chest_Synergy_Slots_01	188034192
+Play_OBJ_Chest_Synergy_Win_01	84116464
+Play_OBJ_chest_unlock_01	378784674
+Play_OBJ_cigarette_throw_01	976261244
+Play_OBJ_coin_large_01	760837033
+Play_OBJ_coin_medium_01	647842765
+Play_OBJ_coin_small_01	893828573
+Play_OBJ_coin_spill_01	739855408
+Play_OBJ_compass_point_01	634875724
+Play_OBJ_computer_boop_01	1036901426
+Play_obj_computer_break_01 {r}	43434999,405491415
+Play_OBJ_coolant_leak_01	677852757
+Play_OBJ_cryochamber_close_01	966155471
+Play_OBJ_cryo_freeze_01	317999029
+Play_OBJ_crystal_shatter_01 {r}	179748898,748881496,1070859991
+Play_OBJ_cursepot_loop_01	29492481
+Play_OBJ_cursepot_shatter_01	728980202
+Play_OBJ_cursepot_wiggle_01 {r}	891218623,972750268
+Play_OBJ_daggershield_shot_01	328790448
+Play_OBJ_daggershield_start_01	77037152
+Play_OBJ_dead_again_01	696920121
+Play_OBJ_decoy_trigger_01	180840506
+Play_OBJ_desk_flip_01	671789394
+Play_OBJ_detonate_push_01	1010342443
+Play_OBJ_dice_bless_01	344983852
+Play_OBJ_door_gate_01	303792733
+Play_OBJ_door_open_01	762751777
+Play_OBJ_drum_break_01 {r}	467515010,1055479253
+Play_OBJ_elevator_arrive_01	760211786
+Play_OBJ_elevator_depart_02	54229975
+Play_OBJ_elevator_leave_01	214321245
+Play_OBJ_elevator_spin_01	379905975
+Play_OBJ_enemy_charmed_01	140822857
+Play_OBJ_final_chest_01	386775038
+Play_OBJ_fortune_shield_01	1036901426,1072343033
+Play_OBJ_fuse_loop_01	85790195
+Play_OBJ_gate_open_01	914880030
+Play_OBJ_gate_slam_01	131835744
+Play_OBJ_glassbottle_shatter_01	315133962
+Play_obj_glass_break_01 {r}	191722730,270804722
+Play_OBJ_glass_shatter_01 {r}	232901528,252587261,426388186,750393034
+Play_OBJ_goldenlock_open_01	48619180
+Play_OBJ_goldkey_pickup_01	402150124
+Play_OBJ_grate_fall_01	112280805
+Play_OBJ_heart_heal_01	204509540
+Play_OBJ_hook_pull_01 {r}	561950169,667712469,836929558
+Play_OBJ_hook_shot_01	884218535
+Play_OBJ_hugedoor_close_01	145213450
+Play_OBJ_hugedoor_open_01	770938495
+Play_OBJ_ironcoin_flip_01	566404250
+Play_OBJ_ironcoin_wish_01	494962203
+Play_OBJ_item_pickup_01	482962643
+Play_OBJ_item_purchase_01	565432800
+Play_OBJ_item_spawn_01	208145197
+Play_OBJ_jetpack_start_01 {m}	61809690,872963768
+Play_obj_katana_slash_01 {r}	414832105,472893548,874389503
+Play_OBJ_key_impact_01	407713857
+Play_OBJ_lamentbox_open_01	529198131
+Play_OBJ_lamentbox_use_01	902172999
+Play_OBJ_lantern_shatter_01	908409193
+Play_OBJ_lightning_flash_01	903371250
+Play_OBJ_lock_jiggle_01	536809351
+Play_OBJ_lock_pick_01	511784765
+Play_OBJ_med_kit_01	376441434
+Play_OBJ_metacoin_collect_01	9743618
+Play_OBJ_metalskin_activate_01	378771339
+Play_OBJ_metalskin_deflect_01	744552677
+Play_OBJ_metroid_roll_01	281348659
+Play_OBJ_metronome_fail_01	170504071
+Play_OBJ_metronome_jingle_01	400451152
+Play_OBJ_minecart_brake_01	1055869291
+Play_OBJ_minecart_loop_01	291598720
+Play_OBJ_mine_beep_01	1037752115
+Play_OBJ_mine_set_01	389188394
+Play_OBJ_mirror_shatter_01	27323063
+Play_OBJ_moondoor_close_01	295942267
+Play_OBJ_nuke_blast_01	1010873937
+Play_OBJ_orange_love_01	1010487053
+Play_OBJ_passive_get_01	219850235
+Play_OBJ_pastkiller_charge_01 {m}	278278389,767570892
+Play_OBJ_paydaydrill_end_01	90668115
+Play_OBJ_paydaydrill_loop_01	71538810
+Play_OBJ_paydaydrill_start_01	1061710375
+Play_OBJ_plank_break_01	117087030
+Play_OBJ_platter_crunch_01	569795465
+Play_OBJ_poisonvial_shatter_01 {r}	365588994,487331682
+Play_OBJ_pot_shatter_01 {r}	113018456,496227592,700140935
+Play_OBJ_powerstar_use_01 {m}	232387877,709403355
+Play_OBJ_power_up_01	764341105
+Play_OBJ_prize_won_01	350816923
+Play_OBJ_purchase_unable_01	523809329
+Play_OBJ_redchest_spawn_01	1068259848
+Play_OBJ_rock_break_01 {r}	190833036,497041843,509379737
+Play_OBJ_rope_escape_01	82284014
+Play_OBJ_secret_door_01	719625906
+Play_OBJ_shells_shower_01	920213615
+Play_OBJ_shrine_accept_01	1022493269
+Play_OBJ_silenceblank_small_01	34986896
+Play_OBJ_skeleton_collapse_01 {r}	260754909,522547388,692876011
+Play_obj_slipsign_break_01 {r}	117980100,206785954
+Play_OBJ_smallchest_spawn_01	881168803
+Play_OBJ_spears_clank_01	53351106
+Play_OBJ_spears_open_01	53110811
+Play_OBJ_stone_crumble_01	236271871
+Play_OBJ_supplycrate_open_01	631968050
+Play_OBJ_supplydrop_activate_01	653322924
+Play_OBJ_synergy_get_01	296152028
+Play_OBJ_table_flip_01 {r}	189569884,873503763,966647217
+Play_OBJ_teleport_activate_01	202504002
+Play_OBJ_teleport_arrive_01	610912078
+Play_OBJ_teleport_depart_01	363885235
+Play_OBJ_time_bell_01	860853793
+Play_OBJ_time_zone_01	50373375,696920121
+Play_obj_toilet_break_01 {r}	777725573,884552522
+Play_OBJ_trashbag_burst_01	758578974
+Play_OBJ_turret_fade_01	208174151
+Play_OBJ_turret_set_01	1015460185
+Play_OBJ_tv_bounce_01 {r}	456653640,813873570,982246839
+Play_obj_vent_break_01 {r}	146277133,443785709
+Play_OBJ_water_flow_01	58109506
+Play_OBJ_weapon_pickup_01	467534172
+Play_PET_chicken_summon_01 {r}	484184872,680543518
+Play_PET_dog_bark_01	917490163
+Play_PET_dog_dig_01 {r}	669491768,1058903812
+Play_PET_junk_punch_01	633381739
+Play_PET_junk_slash_01	207482091
+Play_PET_junk_spin_01 {r}	613887496,729649162
+Play_PET_junk_splat_01 {r}	150427047,243381055,1040341608
+Play_PET_owl_hoot_01	602809750
+Play_PET_pig_cry_01	490320936
+Play_PET_tiny_chomp_01	693349599
+Play_PET_wolf_bark_01	1027269633
+Play_PET_wolf_bite_01	440287307
+Play_PET_wolf_growl_01	55876490
+Play_Respawn	301388213
+Play_Respawn_Convict	301388213
+Play_Respawn_Ninja	905062205
+Play_Respawn_Robot	805167117
+Play_Roll	802075945,204511328,356832459
+Play_Roll_Cosmonaut	204511328,356832459,802075945
+Play_s_ENM_statue_intro_01	200688510
+Play_TRP_bullet_shot_01 {r}	395489726,745384585,1059884625
+Play_TRP_flame_torch_01	152064598
+Play_UI_ammonomicon_intro_01	651161635
+Play_UI_ammonomicon_open_01	876581882
+Play_UI_boss_intro_01	469236070
+Play_UI_card_open_01	816128242
+Play_UI_challenge_clear_01	352708404,873623091
+Play_UI_cooldown_ready_01	950539918
+Play_UI_gameover_lockon_01	651414609
+Play_UI_gameover_reticle_01	10665726,651414609
+Play_UI_gameover_shot_01	799268177
+Play_UI_gameover_start_01	1037216309
+Play_UI_map_open_01	444618126
+Play_UI_menu_back_01	676297199
+Play_UI_menu_characterselect_01	873623091
+Play_UI_menu_confirm_01	649130100
+Play_UI_menu_pause_01	500274322
+Play_UI_menu_select_01	585968602
+Play_UI_page_turn_01	869389453
+Play_UI_secret_reveal_01	413060503
+Play_UI_titleintro	749485456
+Play_VO_bashellisk_hiss_01 {r}	5850249,264214122,445077000
+Play_VO_bombshee_cackle_01	81565570
+Play_VO_bulletbros_cheer_01	88973557
+Play_VO_cannon_intro_01	261021070
+Play_VO_dragun_death_01	389390146
+Play_VO_fairy_spawn_01	475802130
+Play_VO_gorgun_attack_01 {r}	340210272,932663749
+Play_VO_gorgun_laugh_01 {r}	680369332,932140837,996183248
+Play_VO_gorgun_laugh_02	877555659
+Play_VO_kali_death_01	310508945
+Play_VO_lichA_cackle_01	1032012050
+Play_VO_lichA_chuckle_01	762324457
+Play_VO_lichB_death_01	183753795
+Play_VO_lichC_death_01	707665920
+Play_VO_LichC_intro_01	870256742
+Play_VO_mimic_awake_01	1008102872
+Play_VO_phantom_death_01	706940978
+Play_WPN_accent_ice_01 {r}	78156304,634899368,677396258
+Play_WPN_ak47_shells_01 {r}	120467242,791453858,899115345
+Play_WPN_anvil_impact_01 {r}	360630495,399852300,553349169,556365599
+Play_WPN_banana_impact_01	788253902
+Play_WPN_beam_slash_01	12242523
+Play_WPN_bees_impact_01 {r}	97949118,849731018,999023464
+Play_WPN_blackhole_shot_05 {r} {m}	152185950,283223849,479446317
+Play_WPN_blam_impact_01 {r}	622865931,728156802,996905267
+Play_WPN_blasphemy_shot_01 {r}	420276405,602042138,616736802
+Play_WPN_blasterbow_shot_01 {r}	10050083,334432988,393863599,1068756149
+Play_WPN_blastrifle_shot_01 {r}	10050083,119932327,334432988,438346677,453779093,1068756149
+Play_WPN_BoxingGlove_Impact_01	126830999
+Play_WPN_box_impact_01 {r}	45241065,55817032,673423363
+Play_WPN_bsg_shot_01	937044838,1037694788
+Play_WPN_Bubbler_Drink_01	308797414
+Play_WPN_cerebralbore_loop_01	651353661
+Play_WPN_claw_blast_01 {r}	287966179,517732173,941185051
+Play_WPN_comm4nd0_shot_01 {r}	125209834,415582754,515130317,1048989834
+Play_WPN_Corsair_Synergy_Impact_01	15318424
+Play_WPN_dawnhammer_charge_01	167203964
+Play_WPN_dawnhammer_loop_01 {m}	225859784,279505931,651392717
+Play_WPN_deck4rd_impact_01 {r}	360630495,399852300,556365599
+Play_WPN_devolver_morph_01	664524039
+Play_WPN_distortion_split_01	500232923
+Play_WPN_duelingpistol_impact_01 {r}	332744834,864030466,895955731
+Play_WPN_egg_impact_01	57306531
+Play_WPN_elephantgun_shot_01 {r}	15651212,192875976,235551330,943606595,1058332935,1071916180
+Play_WPN_energy_accent_01 {r}	790600255,992033076,1003450700
+Play_WPN_energy_impact_01 {r}	115622314,350979041
+Play_WPN_eyeballgun_impact_01 {r}	276553414,443586523,667760217
+Play_WPN_fish_impact_01	1003048844
+Play_WPN_flame_impact_01 {r}	79399098,230478129,674978835
+Play_WPN_glass_impact_01 {r}	521438304,570923272,654708042,963941644
+Play_WPN_glitter_impact_01 {r}	45241065,55817032,347809957,673423363
+Play_WPN_golddoublebarrelshotgun_shot_01 {r}	192875976,943606595,1019672372,1071916180
+Play_WPN_grasshopper_impact_01 {r}	262122889,676111008,777751078
+Play_WPN_Gun_Charge_01 [WPN_Guns=Anvil]	139170846,457533215
+Play_WPN_Gun_Charge_01 [WPN_Guns=Baseball]	646551088
+Play_WPN_Gun_Charge_01 [WPN_Guns=Blackhole]	370597065
+Play_WPN_Gun_Charge_01 [WPN_Guns=BombGun] {m}	753249001,800947741
+Play_WPN_Gun_Charge_01 [WPN_Guns=BountyHunterArm]	819823152
+Play_WPN_Gun_Charge_01 [WPN_Guns=BSG]	917826502
+Play_WPN_Gun_Charge_01 [WPN_Guns=Camera]	768042144
+Play_WPN_Gun_Charge_01 [WPN_Guns=Charger]	30606484
+Play_WPN_Gun_Charge_01 [WPN_Guns=CharmedBow]	933070859
+Play_WPN_Gun_Charge_01 [WPN_Guns=CrescentBow]	182467887
+Play_WPN_Gun_Charge_01 [WPN_Guns=DesertEagle]	316610452
+Play_WPN_Gun_Charge_01 [WPN_Guns=Glaive]	450755968
+Play_WPN_Gun_Charge_01 [WPN_Guns=GunBow]	83700015
+Play_WPN_Gun_Charge_01 [WPN_Guns=MegaBlaster]	172305257
+Play_WPN_Gun_Charge_01 [WPN_Guns=PulseHandgun]	142322434
+Play_WPN_Gun_Charge_01 [WPN_Guns=RailgunV]	914213733
+Play_WPN_Gun_Charge_01 [WPN_Guns=SeriousCannon] {m}	139170846,457533215,950908749
+Play_WPN_Gun_Charge_01 [WPN_Guns=SharkGun] {m}	139170846,658312365,660764364
+Play_WPN_Gun_Charge_01 [WPN_Guns=Sling]	846151512
+Play_WPN_Gun_Charge_01 [WPN_Guns=SunlightSpear] {m}	818712890,933647920
+Play_WPN_Gun_Charge_01 [WPN_Guns=Thor] {m}	459831114,933647920
+Play_WPN_Gun_Charge_01 [WPN_Guns=ZillaShotgun]	475070806
+Play_WPN_Gun_Charge_02 [WPN_Guns=Baseball]	1014992782
+Play_WPN_Gun_Charge_02 [WPN_Guns=BountyHunterArm]	888458779
+Play_WPN_Gun_Charge_02 [WPN_Guns=BSG]	367761426
+Play_WPN_Gun_Charge_02 [WPN_Guns=CharmedBow]	894054463
+Play_WPN_Gun_Charge_02 [WPN_Guns=RailgunV]	260205583
+Play_WPN_Gun_Charge_02 [WPN_Guns=Woodbow]	707776195
+Play_WPN_Gun_Finale_01 [WPN_Guns=BlackRevolver]	578745993
+Play_WPN_Gun_Finale_01 [WPN_Guns=IceBreaker] {r}	192875976,943606595,1071916180
+Play_WPN_Gun_Finale_01 [WPN_Guns=Judge] {r}	137323797,787183582,858685268
+Play_WPN_Gun_Finale_01 [WPN_Guns=Lux]	449436959
+Play_WPN_Gun_Finale_01 [WPN_Guns=Mailbox]	132158191
+Play_WPN_Gun_Finale_01 [WPN_Guns=Slinger]	84158783
+Play_WPN_Gun_Finale_01 [WPN_Guns=Teapot]	667958967
+Play_WPN_Gun_Finale_01 [WPN_Guns=WindUpGun] {r}	119932327,438346677,453779093
+Play_WPN_Gun_Finale_01 [WPN_Guns=Zapper]	919474595
+Play_WPN_Gun_Musical_01 [WPN_Guns=Lute] {r}	1786369,240603407,366942982,488161076,627462224,843656205,907514284,1003017468
+Play_WPN_Gun_Reload_01 [WPN_Guns=ak47]	485336357
+Play_WPN_Gun_Reload_01 [WPN_Guns=ArmorGunB]	880194087
+Play_WPN_Gun_Reload_01 [WPN_Guns=AWP]	333149873
+Play_WPN_Gun_Reload_01 [WPN_Guns=Balloon]	301009148
+Play_WPN_Gun_Reload_01 [WPN_Guns=Barrel]	998027711
+Play_WPN_Gun_Reload_01 [WPN_Guns=Battery]	485336357,731153990
+Play_WPN_Gun_Reload_01 [WPN_Guns=BigShotgun]	352829400
+Play_WPN_Gun_Reload_01 [WPN_Guns=Blackhole]	943243780
+Play_WPN_Gun_Reload_01 [WPN_Guns=Blasphemy]	990767093
+Play_WPN_Gun_Reload_01 [WPN_Guns=Blunderbuss]	520528604
+Play_WPN_Gun_Reload_01 [WPN_Guns=Brickgun]	496482588
+Play_WPN_Gun_Reload_01 [WPN_Guns=BubbleGun] {r}	292988338,1000534287
+Play_WPN_Gun_Reload_01 [WPN_Guns=Chamber_Abbey]	679356189
+Play_WPN_Gun_Reload_01 [WPN_Guns=CheeseGun]	775567424
+Play_WPN_Gun_Reload_01 [WPN_Guns=Claw]	556806219
+Play_WPN_Gun_Reload_01 [WPN_Guns=Colt1851]	471232212
+Play_WPN_Gun_Reload_01 [WPN_Guns=CrestFall] {r}	88227196,260148036,331296896,722525536
+Play_WPN_Gun_Reload_01 [WPN_Guns=Crossbow]	497934719
+Play_WPN_Gun_Reload_01 [WPN_Guns=Dartgun]	1051229838
+Play_WPN_Gun_Reload_01 [WPN_Guns=DesertEagle]	144380917
+Play_WPN_Gun_Reload_01 [WPN_Guns=e12]	731153990
+Play_WPN_Gun_Reload_01 [WPN_Guns=ElephantGun]	504618425
+Play_WPN_Gun_Reload_01 [WPN_Guns=ExoticGun]	715178829,928678104
+Play_WPN_Gun_Reload_01 [WPN_Guns=FossilGun]	146090694
+Play_WPN_Gun_Reload_01 [WPN_Guns=FrostGiant]	649017400
+Play_WPN_Gun_Reload_01 [WPN_Guns=Glacier]	42900394,383632052
+Play_WPN_Gun_Reload_01 [WPN_Guns=GunCrown]	144380917,383632052,990767093
+Play_WPN_Gun_Reload_01 [WPN_Guns=HLD]	591535307,731153990
+Play_WPN_Gun_Reload_01 [WPN_Guns=IceBreaker]	383632052
+Play_WPN_Gun_Reload_01 [WPN_Guns=jk47]	674862932
+Play_WPN_Gun_Reload_01 [WPN_Guns=Key]	485336357,990767093
+Play_WPN_Gun_Reload_01 [WPN_Guns=Lute]	153790320,200560808,724253238
+Play_WPN_Gun_Reload_01 [WPN_Guns=Lux]	42900394
+Play_WPN_Gun_Reload_01 [WPN_Guns=m1Rifle]	37006062
+Play_WPN_Gun_Reload_01 [WPN_Guns=m79GrenadeLauncher]	161844558
+Play_WPN_Gun_Reload_01 [WPN_Guns=Magnum]	341511377
+Play_WPN_Gun_Reload_01 [WPN_Guns=Mailbox]	403243982
+Play_WPN_Gun_Reload_01 [WPN_Guns=Origami]	766903068
+Play_WPN_Gun_Reload_01 [WPN_Guns=PeaShooter]	938879337
+Play_WPN_Gun_Reload_01 [WPN_Guns=Planet]	217845561
+Play_WPN_Gun_Reload_01 [WPN_Guns=PlasmaCell]	260148036
+Play_WPN_Gun_Reload_01 [WPN_Guns=RadGun]	684202392
+Play_WPN_Gun_Reload_01 [WPN_Guns=RPG]	928678104
+Play_WPN_Gun_Reload_01 [WPN_Guns=SAA]	591535307
+Play_WPN_Gun_Reload_01 [WPN_Guns=Screechgun]	715178829
+Play_WPN_Gun_Reload_01 [WPN_Guns=Shotgun]	74059479
+Play_WPN_Gun_Reload_01 [WPN_Guns=Skullgun]	895453254
+Play_WPN_Gun_Reload_01 [WPN_Guns=SpaceShotgun]	74059479,731153990
+Play_WPN_Gun_Reload_01 [WPN_Guns=Special38]	821924980
+Play_WPN_Gun_Reload_01 [WPN_Guns=SpellActionRevolver]	439000814
+Play_WPN_Gun_Reload_01 [WPN_Guns=Starpew]	767367269
+Play_WPN_Gun_Reload_01 [WPN_Guns=Sword]	40938044,990767093
+Play_WPN_Gun_Reload_01 [WPN_Guns=Teapot]	775027313
+Play_WPN_Gun_Reload_01 [WPN_Guns=Tetris]	235138752
+Play_WPN_Gun_Reload_01 [WPN_Guns=ThatYellowBlaster]	556806219,731153990
+Play_WPN_Gun_Reload_01 [WPN_Guns=VoidCannon]	260148036,833096473
+Play_WPN_Gun_Reload_01 [WPN_Guns=WindUpGun] {r}	400756397,706227259,773705839,1023590481
+Play_WPN_Gun_Reload_01 [WPN_Guns=WoodGun]	291537593
+Play_WPN_Gun_Reload_01 [WPN_Guns=YariRocketLauncher]	833096473
+Play_WPN_Gun_Reload_01 [WPN_Guns=Zapper]	890656352
+Play_WPN_Gun_Shot_01 [WPN_Guns=ak47] {r}	591513616,800840782,902419381
+Play_WPN_Gun_Shot_01 [WPN_Guns=Angel] {m}	96423604,225859784
+Play_WPN_Gun_Shot_01 [WPN_Guns=AntGoop] {r}	13782322,393863599,550088552,718572470
+Play_WPN_Gun_Shot_01 [WPN_Guns=ArmorGunB] {r}	200813580,364745878,755246728
+Play_WPN_Gun_Shot_01 [WPN_Guns=Augun]	1019672372
+Play_WPN_Gun_Shot_01 [WPN_Guns=AWP] {r}	191287333,297405112,567305924
+Play_WPN_Gun_Shot_01 [WPN_Guns=Balloon]	600493414
+Play_WPN_Gun_Shot_01 [WPN_Guns=Barrel] {r}	461968435,470777877,663352933
+Play_WPN_Gun_Shot_01 [WPN_Guns=Baseball]	209155351
+Play_WPN_Gun_Shot_01 [WPN_Guns=Battery] {r}	452458663,524169376,669822635,854534017,869073106,917045034
+Play_WPN_Gun_Shot_01 [WPN_Guns=Beehive] {r}	147807702,428805239,560452521,717237044,936959507
+Play_WPN_Gun_Shot_01 [WPN_Guns=BeholsterEye] {r}	13782322,15651212,235551330,550088552,718572470,1058332935
+Play_WPN_Gun_Shot_01 [WPN_Guns=BetaRay] {m}	115735978,480512939,816035008
+Play_WPN_Gun_Shot_01 [WPN_Guns=BigShotgun] {r}	293330473,432143667,843852674
+Play_WPN_Gun_Shot_01 [WPN_Guns=BlackRevolver] {r}	291207000,543216404,890369116
+Play_WPN_Gun_Shot_01 [WPN_Guns=Blasphemy] {r}	637079498,709071122,1069919033
+Play_WPN_Gun_Shot_01 [WPN_Guns=BlasterBow]	393863599
+Play_WPN_Gun_Shot_01 [WPN_Guns=Blunderbuss] {r}	486928332,536699086,1027978887
+Play_WPN_Gun_Shot_01 [WPN_Guns=BombGun]	644630301
+Play_WPN_Gun_Shot_01 [WPN_Guns=BountyHunterArm]	956893544
+Play_WPN_Gun_Shot_01 [WPN_Guns=BoxingGlove] {r}	343753328,633837773,884155331
+Play_WPN_Gun_Shot_01 [WPN_Guns=Brickgun] {r}	826913904,951558298
+Play_WPN_Gun_Shot_01 [WPN_Guns=BubbleGun] {r}	151460048,343015836,530987240,746666080,867190444
+Play_WPN_Gun_Shot_01 [WPN_Guns=BurningHand]	965209532
+Play_WPN_Gun_Shot_01 [WPN_Guns=Cactus] {r}	72284646,115582343,399907937
+Play_WPN_Gun_Shot_01 [WPN_Guns=Camera]	566175479
+Play_WPN_Gun_Shot_01 [WPN_Guns=Cash] {r}	223416224,343635155,931755708,1015706995
+Play_WPN_Gun_Shot_01 [WPN_Guns=CerebralBore]	220044643
+Play_WPN_Gun_Shot_01 [WPN_Guns=Chamber_Abbey]	46585484
+Play_WPN_Gun_Shot_01 [WPN_Guns=Chamber_Catacomb]	402563781
+Play_WPN_Gun_Shot_01 [WPN_Guns=Chamber_Forge] {m}	963337163,1062737302
+Play_WPN_Gun_Shot_01 [WPN_Guns=Chamber_Hell] {m}	919600418,967283067
+Play_WPN_Gun_Shot_01 [WPN_Guns=Chamber_Mines]	822184386,1067172794
+Play_WPN_Gun_Shot_01 [WPN_Guns=Chamber_Rat] {r}	974857747,981064751
+Play_WPN_Gun_Shot_01 [WPN_Guns=Chamber_Sewer] {r}	764047453,893768694,921577549
+Play_WPN_Gun_Shot_01 [WPN_Guns=ChargeLaser]	101124516,928871688
+Play_WPN_Gun_Shot_01 [WPN_Guns=Charger]	1073013007
+Play_WPN_Gun_Shot_01 [WPN_Guns=CharmedBow]	17918764
+Play_WPN_Gun_Shot_01 [WPN_Guns=CheeseGun] {r}	308607390,518936809,682502978
+Play_WPN_Gun_Shot_01 [WPN_Guns=Claw] {r}	137150558,317197240,614950322,823183847
+Play_WPN_Gun_Shot_01 [WPN_Guns=Cold45] {r}	247313180,473446140,782826110
+Play_WPN_Gun_Shot_01 [WPN_Guns=Colt1851] {r}	136037731,216320493,760360887
+Play_WPN_Gun_Shot_01 [WPN_Guns=CombineBomb]	511909652
+Play_WPN_Gun_Shot_01 [WPN_Guns=CombineRifle] {r}	611012874,633691185,910623833
+Play_WPN_Gun_Shot_01 [WPN_Guns=Comm4nd0]	415582754
+Play_WPN_Gun_Shot_01 [WPN_Guns=Composite] {r}	15651212,191287333,235551330,297405112,567305924,1058332935
+Play_WPN_Gun_Shot_01 [WPN_Guns=Controller]	175841617
+Play_WPN_Gun_Shot_01 [WPN_Guns=CrescentBow]	269382646,393863599
+Play_WPN_Gun_Shot_01 [WPN_Guns=CrestFall] {r}	78156304,524169376,634899368,669822635,677396258,917045034
+Play_WPN_Gun_Shot_01 [WPN_Guns=CrossbowShotgun] {r}	666960526,834561228,1030931194
+Play_WPN_Gun_Shot_01 [WPN_Guns=Dartgun] {r}	765492821,912481059,931639929
+Play_WPN_Gun_Shot_01 [WPN_Guns=DawnHammer]	901006911
+Play_WPN_Gun_Shot_01 [WPN_Guns=Deck4rd] {r}	619455747,631655681,762525208
+Play_WPN_Gun_Shot_01 [WPN_Guns=DemonHead] {m}	213323847,281327377,940848108
+Play_WPN_Gun_Shot_01 [WPN_Guns=DesertEagle] {r}	15651212,235551330,1058332935
+Play_WPN_Gun_Shot_01 [WPN_Guns=Devolver] {r}	664524039,790600255,992033076,1003450700
+Play_WPN_Gun_Shot_01 [WPN_Guns=Dpad] {r}	467274295,650392378,901563910
+Play_WPN_Gun_Shot_01 [WPN_Guns=DuelingPistol]	391245596
+Play_WPN_Gun_Shot_01 [WPN_Guns=e12] {r}	10050083,334432988,1068756149
+Play_WPN_Gun_Shot_01 [WPN_Guns=EarthWormGun] {r}	82695532,480436091,658251802
+Play_WPN_Gun_Shot_01 [WPN_Guns=ElephantGun_Synergy] {r}	192875976,838087307,943606595,1071916180
+Play_WPN_Gun_Shot_01 [WPN_Guns=EnergyCannon] {m}	226630728,651392717,911392588
+Play_WPN_Gun_Shot_01 [WPN_Guns=EvoA] {r}	59771442,458509170,572772078
+Play_WPN_Gun_Shot_01 [WPN_Guns=EvoC] {r}	591370231,975442794,1011437038
+Play_WPN_Gun_Shot_01 [WPN_Guns=EvoD] {m}	454671097,516774424
+Play_WPN_Gun_Shot_01 [WPN_Guns=ExoticGun]	749235388
+Play_WPN_Gun_Shot_01 [WPN_Guns=EyeballGun] {r}	13782322,550088552,718572470
+Play_WPN_Gun_Shot_01 [WPN_Guns=Flare]	396094945
+Play_WPN_Gun_Shot_01 [WPN_Guns=FlashRay] {r}	119932327,221336514,322623581,438346677,453779093,854735836
+Play_WPN_Gun_Shot_01 [WPN_Guns=FossilGun] {m}	92921246,725294788
+Play_WPN_Gun_Shot_01 [WPN_Guns=FreezeRay] {m}	43948637,317456123,907522086
+Play_WPN_Gun_Shot_01 [WPN_Guns=FrostGiant] {r}	192875976,247313180,473446140,782826110,943606595,1071916180
+Play_WPN_Gun_Shot_01 [WPN_Guns=FutureAssaultRifle] {r}	91738197,512178280,639290076
+Play_WPN_Gun_Shot_01 [WPN_Guns=Glacier] {r}	78156304,247313180,473446140,634899368,677396258,782826110
+Play_WPN_Gun_Shot_01 [WPN_Guns=Glaive]	577205419
+Play_WPN_Gun_Shot_01 [WPN_Guns=Grasshopper]	918968512
+Play_WPN_Gun_Shot_01 [WPN_Guns=Grenade]	385021336
+Play_WPN_Gun_Shot_01 [WPN_Guns=Guitar]	142057589,503879098,623379254
+Play_WPN_Gun_Shot_01 [WPN_Guns=GunCrown] {r}	78156304,271063494,458685442,489101152,634899368,677396258,820683849,945392044
+Play_WPN_Gun_Shot_01 [WPN_Guns=Guzheng]	876447128
+Play_WPN_Gun_Shot_01 [WPN_Guns=Helix] {r}	228799844,790600255,892323566,953088090,992033076,1003450700
+Play_WPN_Gun_Shot_01 [WPN_Guns=HLD] {r}	300489871,341334717,967336831
+Play_WPN_Gun_Shot_01 [WPN_Guns=IceBreaker] {r}	77321339,240274486,329088695
+Play_WPN_Gun_Shot_01 [WPN_Guns=IceOgre]	432651814,826735078
+Play_WPN_Gun_Shot_01 [WPN_Guns=jk47] {r}	10299801,682716808,722876944
+Play_WPN_Gun_Shot_01 [WPN_Guns=Key] {r}	271063494,366345821,458685442,489101152,820683849,855616463,945392044,988201772
+Play_WPN_Gun_Shot_01 [WPN_Guns=Kthulu] {r}	330367495,618917589,949245097
+Play_WPN_Gun_Shot_01 [WPN_Guns=Lamp] {r}	301329891,844017997,1000499749
+Play_WPN_Gun_Shot_01 [WPN_Guns=LaserLotus] {r}	315661998,319314007,577653840,657445852,659886594,685245246,768717238,939457237
+Play_WPN_Gun_Shot_01 [WPN_Guns=LifeOrb] {m}	98543012,427692811
+Play_WPN_Gun_Shot_01 [WPN_Guns=Looper] {r}	228628991,746728798,1001325638
+Play_WPN_Gun_Shot_01 [WPN_Guns=Lute] {r}	285641611,434504288
+Play_WPN_Gun_Shot_01 [WPN_Guns=Lux] {r}	315661998,319314007,657445852,659886594,768717238
+Play_WPN_Gun_Shot_01 [WPN_Guns=m1911] {r}	80143077,83595542,251429102
+Play_WPN_Gun_Shot_01 [WPN_Guns=m79GrenadeLauncher] {r}	209708069,838452771,1047486887
+Play_WPN_Gun_Shot_01 [WPN_Guns=Mac10] {r}	74075402,630073999,849191298
+Play_WPN_Gun_Shot_01 [WPN_Guns=MagicSniperRifle] {r}	123957049,144396173,191287333,297405112,418036946,567305924
+Play_WPN_Gun_Shot_01 [WPN_Guns=Magnum] {r}	208154025,936067582,1057129134
+Play_WPN_Gun_Shot_01 [WPN_Guns=Mailbox] {r}	450705730,827179948,1032382807
+Play_WPN_Gun_Shot_01 [WPN_Guns=MassShotgun] {r}	192875976,776722354,943606595,945691012,958115376,1071916180
+Play_WPN_Gun_Shot_01 [WPN_Guns=MeatBoy] {r}	13782322,33900382,277949759,550088552,605583376,718572470
+Play_WPN_Gun_Shot_01 [WPN_Guns=MeatLauncher]	264488908
+Play_WPN_Gun_Shot_01 [WPN_Guns=MegaBlaster]	774316690
+Play_WPN_Gun_Shot_01 [WPN_Guns=Melter] {m}	651392717,685665840,989720907
+Play_WPN_Gun_Shot_01 [WPN_Guns=Membrane] {r}	13782322,125209834,515130317,550088552,718572470,1048989834
+Play_WPN_Gun_Shot_01 [WPN_Guns=Miner] {r}	524169376,669822635,917045034
+Play_WPN_Gun_Shot_01 [WPN_Guns=Minigun] {r}	366345821,855616463,988201772
+Play_WPN_Gun_Shot_01 [WPN_Guns=MoonrakerLaser] {m}	268751427,662644711,720116070,899582751,962242868
+Play_WPN_Gun_Shot_01 [WPN_Guns=MoonTiara] {r} {m}	357134883,440352806,594710465,967551963
+Play_WPN_Gun_Shot_01 [WPN_Guns=MutantArm] {m}	922957506,964868304
+Play_WPN_Gun_Shot_01 [WPN_Guns=MutantArm_Electric] {m}	234650513,922957506
+Play_WPN_Gun_Shot_01 [WPN_Guns=Nailgun]	851198212
+Play_WPN_Gun_Shot_01 [WPN_Guns=Origami] {r}	378739003,401954987,594275156
+Play_WPN_Gun_Shot_01 [WPN_Guns=PeaShooter] {r}	167729726,246292833
+Play_WPN_Gun_Shot_01 [WPN_Guns=Phoenix] {r}	15651212,235551330,965209532,1058332935
+Play_WPN_Gun_Shot_01 [WPN_Guns=Pillow] {r}	295579049,380285568,839679409
+Play_WPN_Gun_Shot_01 [WPN_Guns=Planet] {r}	775541579,842315587,948468930
+Play_WPN_Gun_Shot_01 [WPN_Guns=PlasmaCell] {r}	577653840,685245246,939457237
+Play_WPN_Gun_Shot_01 [WPN_Guns=PlasmaRifle] {r}	452458663,854534017,869073106
+Play_WPN_Gun_Shot_01 [WPN_Guns=Pollster] {r}	154745237,780457933,841017041
+Play_WPN_Gun_Shot_01 [WPN_Guns=PotGun] {r}	208154025,826913904,936067582,951558298,1057129134
+Play_WPN_Gun_Shot_01 [WPN_Guns=PulseHandgun] {r}	105299113,299596677,679223293
+Play_WPN_Gun_Shot_01 [WPN_Guns=Quad]	324963611
+Play_WPN_Gun_Shot_01 [WPN_Guns=RadiationLaser] {m}	268751427,662644711,720116070
+Play_WPN_Gun_Shot_01 [WPN_Guns=RaidenLaser] {m}	921067407,1018907772
+Play_WPN_Gun_Shot_01 [WPN_Guns=Rattler] {r}	125209834,188996468,441714926,515130317,625032870,1048989834
+Play_WPN_Gun_Shot_01 [WPN_Guns=Rubeadyne]	588240934
+Play_WPN_Gun_Shot_01 [WPN_Guns=Sack] {r}	290538205,524247826,600707925,691045219,984623572
+Play_WPN_Gun_Shot_01 [WPN_Guns=Samus_Fire]	956893544,965209532
+Play_WPN_Gun_Shot_01 [WPN_Guns=Samus_Hyper]	588240934,956893544
+Play_WPN_Gun_Shot_01 [WPN_Guns=Samus_Ice] {r}	78156304,634899368,677396258,956893544
+Play_WPN_Gun_Shot_01 [WPN_Guns=Samus_Wave] {r}	790600255,956893544,992033076,1003450700
+Play_WPN_Gun_Shot_01 [WPN_Guns=Sawgun] {r}	33900382,277949759,605583376
+Play_WPN_Gun_Shot_01 [WPN_Guns=Screechgun]	658451061
+Play_WPN_Gun_Shot_01 [WPN_Guns=SeriousCannon]	143091498
+Play_WPN_Gun_Shot_01 [WPN_Guns=SharkGun]	838431964
+Play_WPN_Gun_Shot_01 [WPN_Guns=ShotgunFullofHate] {r}	13782322,192875976,461968435,470777877,550088552,663352933,718572470,851198212,943606595,1071916180
+Play_WPN_Gun_Shot_01 [WPN_Guns=ShotgunLove] {r}	192875976,943606595,974080583,1071916180
+Play_WPN_Gun_Shot_01 [WPN_Guns=Shotgun] {r}	125209834,515130317,1048989834
+Play_WPN_Gun_Shot_01 [WPN_Guns=Shovel] {r}	162874657,381222067,450981992
+Play_WPN_Gun_Shot_01 [WPN_Guns=Siren] {r}	685530609,884131096,900494183
+Play_WPN_Gun_Shot_01 [WPN_Guns=Skullgun] {r}	331040556,647544800,853433046
+Play_WPN_Gun_Shot_01 [WPN_Guns=Sling]	45274867
+Play_WPN_Gun_Shot_01 [WPN_Guns=SnakePoof] {r}	119932327,188996468,438346677,441714926,453779093,625032870
+Play_WPN_Gun_Shot_01 [WPN_Guns=SpaceRifle] {r}	228799844,892323566,953088090
+Play_WPN_Gun_Shot_01 [WPN_Guns=SpaceShotgun] {r}	776722354,945691012,958115376
+Play_WPN_Gun_Shot_01 [WPN_Guns=Special38] {r}	343635155,931755708,1015706995
+Play_WPN_Gun_Shot_01 [WPN_Guns=SpellActionRevolver] {r}	861280523,957773859,1017891937
+Play_WPN_Gun_Shot_01 [WPN_Guns=Stinger] {r}	154200156,357021500,415582754,849237505
+Play_WPN_Gun_Shot_01 [WPN_Guns=Strafe] {r}	82695532,418098907,480436091,658251802
+Play_WPN_Gun_Shot_01 [WPN_Guns=SunlightSpear]	422966201
+Play_WPN_Gun_Shot_01 [WPN_Guns=Sword] {r}	15651212,235551330,315661998,319314007,366345821,657445852,659886594,768717238,855616463,988201772,1058332935
+Play_WPN_Gun_Shot_01 [WPN_Guns=Tachyon]	41093686
+Play_WPN_Gun_Shot_01 [WPN_Guns=Tank] {r}	186286468,195424117,567209475
+Play_WPN_Gun_Shot_01 [WPN_Guns=Teapot] {r}	309944784,386352040,415043064
+Play_WPN_Gun_Shot_01 [WPN_Guns=TeeShirt] {r}	321712344,391430981,1054000664
+Play_WPN_Gun_Shot_01 [WPN_Guns=Tentacle] {m}	454671097,560246333
+Play_WPN_Gun_Shot_01 [WPN_Guns=Tetris]	908301164
+Play_WPN_Gun_Shot_01 [WPN_Guns=Thor]	314653239,958154528
+Play_WPN_Gun_Shot_01 [WPN_Guns=TinyPew]	65691270
+Play_WPN_Gun_Shot_01 [WPN_Guns=Tranq]	530273545
+Play_WPN_Gun_Shot_01 [WPN_Guns=Trashgun] {r}	414510942,739317080
+Play_WPN_Gun_Shot_01 [WPN_Guns=Trident] {r}	228799844,314653239,892323566,953088090
+Play_WPN_Gun_Shot_01 [WPN_Guns=UnicornHorn2] {m}	75543267,492887748,1061780528
+Play_WPN_Gun_Shot_01 [WPN_Guns=UnicornHorn]	269382646
+Play_WPN_Gun_Shot_01 [WPN_Guns=UpperCaseR]	415582754,663624600
+Play_WPN_Gun_Shot_01 [WPN_Guns=Uzi] {r}	35211621,260557099,524941076
+Play_WPN_Gun_Shot_01 [WPN_Guns=VertebraeK47] {r}	144132381,272710472,493593754
+Play_WPN_Gun_Shot_01 [WPN_Guns=VoidCannon]	883427929
+Play_WPN_Gun_Shot_01 [WPN_Guns=WandBundle] {r}	123957049,144396173,418036946
+Play_WPN_Gun_Shot_01 [WPN_Guns=WoodGun] {r}	277820808,280654602,351776554
+Play_WPN_Gun_Shot_01 [WPN_Guns=YariRocketLauncher] {r}	187178996,217497886,344547103,886542784
+Play_WPN_Gun_Shot_02 [WPN_Guns=BountyHunterArm]	29751334
+Play_WPN_Gun_Shot_02 [WPN_Guns=CharmedBow]	833621688
+Play_WPN_Gun_Shot_02 [WPN_Guns=Composite] {r}	192875976,549681758,611609136,907379166,943606595,1071916180
+Play_WPN_Gun_Shot_02 [WPN_Guns=CrescentBow]	233523317
+Play_WPN_Gun_Shot_02 [WPN_Guns=DesertEagle] {r}	549681758,611609136,907379166
+Play_WPN_Gun_Shot_02 [WPN_Guns=GunBow] {r}	192875976,262110814,682414703,943606595,1071916180
+Play_WPN_Gun_Shot_02 [WPN_Guns=MegaBlaster]	682414703
+Play_WPN_Gun_Shot_02 [WPN_Guns=PulseHandgun] {r}	9608869,533629132,851798182
+Play_WPN_Gun_Shot_02 [WPN_Guns=RailgunV]	38992057,682414703
+Play_WPN_Gun_Shot_02 [WPN_Guns=Railgun]	38992057
+Play_WPN_Gun_Shot_02 [WPN_Guns=Samus_Fire]	682414703,958154528
+Play_WPN_Gun_Shot_02 [WPN_Guns=Samus_Hyper] {r}	194960924,648019825,958154528,1033012410
+Play_WPN_Gun_Shot_02 [WPN_Guns=Samus_Ice]	449436959,958154528
+Play_WPN_Gun_Shot_02 [WPN_Guns=Thor]	593475701
+Play_WPN_Gun_Shot_02 [WPN_Guns=Woodbow]	555518244
+Play_WPN_Gun_Shot_03 [WPN_Guns=BountyHunterArm]	958154528
+Play_WPN_Gun_Shot_03 [WPN_Guns=Samus_Fire] {r}	414309103,590298882,845240867,958154528
+Play_WPN_Gun_Shot_03 [WPN_Guns=Samus_Hyper]	297358284,958154528
+Play_WPN_Gun_Shot_05 [WPN_Guns=Woodbow]	463427196
+Play_wpn_jk47_droop_01	715330280
+Play_WPN_kthulu_blast_01	46540295,971540267
+Play_wpn_kthulu_soul_01	654893109
+Play_WPN_Life_Orb_Blast_01	69694568
+Play_WPN_Life_Orb_Capture_01	790395824
+Play_WPN_Life_Orb_Fade_01	629139773
+Play_WPN_LowerCaseR_Alpha_BulletAlpha_01	1039867694
+Play_WPN_LowerCaseR_Angry_Chump_01	97750792
+Play_WPN_LowerCaseR_Angry_Dork_01	979715869
+Play_WPN_LowerCaseR_Angry_Loser_01	777135140
+Play_WPN_LowerCaseR_Angry_Noodle_01	424808128
+Play_WPN_LowerCaseR_Angry_Taffer_01	608814269
+Play_WPN_LowerCaseR_Bomb_boom_01	740338098
+Play_WPN_LowerCaseR_Bomb_Kaboom_01	385502427
+Play_WPN_LowerCaseR_Bomb_Pow_01	403077273
+Play_WPN_LowerCaseR_Bomb_Rocket_01	154577998
+Play_WPN_LowerCaseR_Bye_Booyakasha_01	83861809
+Play_WPN_LowerCaseR_Bye_Cowabunga_01	619819236
+Play_WPN_LowerCaseR_Bye_Farewell_01	684711188
+Play_WPN_LowerCaseR_Bye_GameOver_01	931041591
+Play_WPN_LowerCaseR_Bye_Goodbye_01	453775900
+Play_WPN_LowerCaseR_Bye_Hastalavista_01	511089088
+Play_WPN_LowerCaseR_Bye_ThanksforPlaying_01	1054815072
+Play_WPN_LowerCaseR_Bye_Thanks_01	1002308207
+Play_WPN_LowerCaseR_Bye_ThankYou_01	773875208
+Play_WPN_LowerCaseR_Bye_Toodles_01	1023481497
+Play_WPN_LowerCaseR_Chest_Chest_01	228870166
+Play_WPN_LowerCaseR_Chest_Hinge_01	120023508
+Play_WPN_LowerCaseR_Chest_Lid_01	314457094
+Play_WPN_LowerCaseR_Chest_Lock_01	37883699
+Play_WPN_LowerCaseR_Chest_Mimic_01	673848236
+Play_WPN_LowerCaseR_Chest_Paint_01	75857799
+Play_WPN_LowerCaseR_Chest_Screw_01	607618104
+Play_WPN_LowerCaseR_Chest_Teeth_01	848784392
+Play_WPN_LowerCaseR_Chest_Tongue_01	918258428
+Play_WPN_LowerCaseR_Chest_Wood_01	531181102
+Play_WPN_LowerCaseR_Magical_Abra_01	195931097
+Play_WPN_LowerCaseR_Magical_Hocus_01	1059525179
+Play_WPN_LowerCaseR_Magical_Kadabra_01	625891489
+Play_WPN_LowerCaseR_Magical_Magic_01	977360846
+Play_WPN_LowerCaseR_Magical_Pocus_01	437838573
+Play_WPN_LowerCaseR_Magical_Spell_01	327814162
+Play_WPN_LowerCaseR_Omega_BulletOmega_01	65832750
+Play_WPN_LowerCaseR_Scary_Boo_01	797221905
+Play_WPN_LowerCaseR_Scary_Charm_01	189502458
+Play_WPN_LowerCaseR_Scary_Cute_01	615179676
+Play_WPN_LowerCaseR_Scary_Ghost_01	674771179
+Play_WPN_LowerCaseR_Scary_Handsome_01	32165089
+Play_WPN_LowerCaseR_Scary_Spooky_01	20619675
+Play_WPN_LowerCaseR_Slayer_Blessed_01	411656080
+Play_WPN_LowerCaseR_Slayer_Silver_01	133863809
+Play_WPN_LowerCaseR_Slayer_Werewolf_01	595852402
+Play_WPN_LowerCaseR_Synergy_BulletPlus_01 {r}	202044989,279283301
+Play_WPN_LowerCaseR_Wealth_Cash_01	123296142
+Play_WPN_LowerCaseR_Wealth_Coins_01	1068282897
+Play_WPN_LowerCaseR_Wealth_Gold_01	678024866
+Play_WPN_LowerCaseR_Wealth_Money_01	897028778
+Play_WPN_LowerCaseR_Wealth_Shells_01	743512058
+Play_WPN_magnum_empty_01 {r}	10733388,43611541,971169235
+Play_WPN_magnum_shells_01 {r}	491733328,839093959,1037174144
+Play_WPN_mailbox_impact_01	66045665
+Play_WPN_megastar_impact_01	224737585
+Play_WPN_metalbullet_impact_01 {r}	171491005,542855485,922970858
+Play_WPN_missile_loop_01	398273241
+Play_WPN_molotov_impact_01	733772957
+Play_WPN_pillow_reload_01	692100287
+Play_WPN_plasmarifle_impact_01	802382763
+Play_WPN_poison_impact_01 {r}	45241065,55817032,276553414,443586523,667760217,673423363
+Play_WPN_pot_impact_01 {r}	409654126,910691893,1001767141
+Play_WPN_radgun_cool_01 {r}	657713999,707860420,901942401
+Play_WPN_radgun_noice_01 {r}	507413401,573502962,652984365
+Play_WPN_radgun_rad_01 {r}	247290782,864172444,1047113198
+Play_WPN_radgun_reload_02	51534552
+Play_WPN_radgun_reload_03	279480950
+Play_WPN_radgun_wack_01 {r}	113916644,131580434,683519978
+Play_WPN_RechargeGun_Recharge_01 {r}	368384166
+Play_WPN_rgun_bullet_01 {r}	216095173,278932978,1020119092
+Play_WPN_SAA_impact_01	425580467
+Play_WPN_SAA_spin_01	318375822
+Play_WPN_saw_impact_01 {r}	183888221,425580467
+Play_WPN_seriouscannon_impact_01 {r}	14399725,210893801,553349169
+Play_WPN_SeriousCannon_Scream_01	829005302
+Play_WPN_sharkgun_eat_01	384484191
+Play_WPN_shell_impact_01 {r}	112166658,118686430,329685535
+Play_WPN_shotgunfullofhate_shot_01 {r}	13782322,192875976,461968435,470777877,550088552,663352933,718572470,851198212,943606595,1071916180
+Play_WPN_shotgun_shells_01 {r}	475927486,491161295,667282975
+Play_WPN_skull_impact_01 {r}	287129957,467658690,1030810230
+Play_WPN_smallrocket_impact_01	219199436
+Play_WPN_spirit_impact_01	142933092
+Play_WPN_spma_shot_01 {r}	208154025,343635155,931755708,936067582,1015706995,1057129134
+Play_WPN_starlet_impact_01	415947172
+Play_WPN_star_impact_01	328562521
+Play_WPN_stdissuelaser_shot_01 {r}	10050083,119932327,334432988,438346677,452458663,453779093,854534017,869073106,1068756149
+Play_WPN_stickycrossbow_shot_01 {r}	393863599,591513616,800840782,902419381
+Play_WPN_sword_impact_01 {r}	127525966,636003326,1058062201
+Play_WPN_tachyon_loop_01	324581856
+Play_WPN_teddy_impact_01 {r}	317483576,647233975,954237292
+Play_WPN_thatyellowblaster_shot_01 {r}	10050083,119932327,334432988,438346677,453779093,1068756149
+Play_WPN_thompson_shot_01 {r}	35211621,260557099,343635155,524941076,931755708,1015706995
+Play_WPN_tiara_impact_01	1041815062
+Play_WPN_tiger_gore_01 {r}	31414462,715354319
+Play_WPN_tiger_growl_01	816543982
+Play_WPN_tiger_swipe_01 {r}	177764557,851873834
+Play_wpn_toxic_impact_01 {r}	24206669,478551649,980709377
+Play_WPN_trashgun_impact_01	592660826
+Play_WPN_Vorpal_Shot_Critical_01	879089047
+Play_WPN_wandbundle_impact_01 {r}	145386084,1039958969
+Play_WPN_woodbeam_extend_01	1045696408
+Play_WPN_woodbeam_impact_01 {r}	439012439,1040447615
+Play_WPN_woodbowlight_impact_01	199095602
+Play_WPN_woodbow_impact_01	776101559
+Play_WPN_zapper_impact_01	200648526
+State_Bullet_Time_on	814004684
+Stop_OBJ_jetpack_loop_01	614307453
+Play_MUS_Dungeon_State_Intro	3990316081
+Play_MUS_Dungeon_State_Drone	2212127529
+Play_MUS_Dungeon_State_LoopA	440608668
+Play_MUS_Dungeon_State_LoopB	440608671
+Play_MUS_Dungeon_State_LoopC	440608670
+Play_MUS_Dungeon_State_LoopD	440608665
+Play_MUS_Dungeon_State_Shop	3032707657
+Play_MUS_Dungeon_State_Secret	787274165
+Play_MUS_Dungeon_State_Winchester	3647834521
+Play_MUS_Dungeon_State_Winner	1021859616
+Play_MUS_State_Sorceress	4257783045
+Play_MUS_State_Elevator	3551659418
+Play_MUS_State_Winner	2615903041
+Play_MUS_Winchester_State_Drone	3846963375
+Play_MUS_Winchester_state_Game	3172517729
+Play_WPN_shotgun_shot_01	1048989834,125209834,515130317
+Play_WPN_shotgun_reload	74059479
+Play_WPN_shotgun_reload_01	74059479
+Play_WPN_gun_empty_01	10733388,971169235,43611541
+Play_WPN_rustysidearm_reload_01	471232212
+Play_WPN_makarov_reload_01	485336357
+Play_WPN_m1911_reload_01	333149873
+Play_WPN_active_reload_01	376441434
+Play_CHR_plasticBullet_step_01	707540100,259496233,980418502
+Play_CHR_metalBullet_step_01	231262612,956645980,128737154
+Play_OBJ_pot_break_01	409654126,113018456,496227592
+Play_OBJ_barrel_break_01	938759983,1035516873,171754167
